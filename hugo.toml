@@ -1,0 +1,7 @@
+baseURL = 'https://trongled.com/'
+languageCode = 'en-us'
+title = 'Trongled'
+
+[params]
+  # "relatedtext" is the text that appears above the tag list at the bottom of pages.
+  relatedtext = "Related"

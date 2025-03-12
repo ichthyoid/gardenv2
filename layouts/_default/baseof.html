@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+ {{ partial "meta.html" . }}
+</head>
+
+<body>
+{{ partial "header.html" . }}
+{{ partial "nav.html" . }}
+<main>
+<header><h1 id="tag_{{ .Title }}">{{ block "title" . }}{{ end }}</h1></header>
+<article>
+{{ block "main" . }}
+{{ .Content }}
+{{ end }}
+{{ partial "nextprev.html" . -}}
+{{ partial "tags.html" . }}
+</article>
+</main>
+{{ block "footer" . }}
+<footer>
+	<a href="{{ .Site.BaseURL }}">{{ .Site.BaseURL }}</a>
+</footer>
+{{ end }}
+</body>
+</html>

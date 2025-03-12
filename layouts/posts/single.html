@@ -1,0 +1,7 @@
+{{ define "title" -}}
+{{ .Title | title }}
+{{- end }}
+{{ define "main" }}
+ <p>{{ .Date.Format "January 2, 2006" }}</p>
+ {{ .Content }}
+{{ end }}

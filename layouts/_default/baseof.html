@@ -8,12 +8,12 @@
 {{ partial "header.html" . }}
 {{ partial "nav.html" . }}
 <main>
-<header><h1 id="tag_{{ .Title }}">{{ block "title" . }}{{ end }}</h1></header>
+	<!--{{if .Title}} <header><h1 id="tag_{{ .Title }}">{{ block "title" . }}{{ end }}</h1></header> {{end}}-->
 <article>
 {{ block "main" . }}
 {{ .Content }}
 {{ end }}
-{{ partial "nextprev.html" . -}}
+{{ partial "nextprev.html" . }}
 {{ partial "tags.html" . }}
 </article>
 </main>

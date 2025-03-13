@@ -5,6 +5,8 @@ title = 'Quotes'
 tags = ['chaos','friends']
 +++
 
+# Quotes
+
 i love my friends so much
 
 “eggies eggies eggies wearing jeggings on this hallows eve” - dan

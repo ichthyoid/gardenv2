@@ -1,0 +1,3 @@
+[site]
+bucket = "./public"
+entry-point = "index.html"

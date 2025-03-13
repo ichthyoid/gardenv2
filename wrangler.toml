@@ -1,2 +1,4 @@
+main = "public/index.html"
+
+[site]
 bucket = "./public"
-main = "index.html"

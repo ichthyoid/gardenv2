@@ -1,0 +1,13 @@
+{{- if isset .Params "author" -}}
+            {{- $tagsLen := len .Params.author -}}
+            {{- if gt $tagsLen 0 -}}
+        <div style="clear:both" class=taglist>
+		{{- with .Site.Params.authortext }}{{ . }}<br>{{ end -}}
+                {{- range $k, $v := .Params.author -}}
+                {{- $url := printf "/author/%s" (. | urlize | lower) -}}
+                <a id="tag_{{ . | lower }}" href="{{ $url | absURL }}">{{ . | title }}</a>
+                {{- if lt $k (sub $tagsLen 1) }} &middot; {{ end -}}
+                {{- end -}}
+        </div>
+            {{- end -}}
+        {{- end }}

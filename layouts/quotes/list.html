@@ -1,0 +1,10 @@
+{{ define "main" }}
+  <ul id="quotes">
+  {{ range .Pages }}
+    <li>
+      <!--<a href="{{ .Permalink }}">{{ .Title }}</a> - {{ .Date.Format "January 2, 2006" }}-->
+	   <a href="{{ .Permalink }}">{{ .Date.Format "January 2, 2006" }} </a>{{ .Content }}
+    </li>
+  {{ end }}
+  </ul>
+{{ end }}

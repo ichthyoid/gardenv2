@@ -45,6 +45,9 @@ img {
 }
 
 #nextprev {
+  margin-bottom: 3.6em;
+  margin-left: 2em;
+  margin-right: 2em;
   #prevart {
     float: left;
     text-align: left;
@@ -55,6 +58,17 @@ img {
   }
   #nextart, #prevart {
     max-width: 33%;
+  }
+}
+
+#quotes{
+  list-style: none;
+  li {
+    margin-bottom: 1em;
+    margin-left: -1.1em;
+    margin-right: 1em;
+	padding: 5px 5px;
+	background: #fff;
   }
 }
 

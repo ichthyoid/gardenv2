@@ -1,4 +1,0 @@
-main = "public/index.html"
-
-[site]
-bucket = "./public"

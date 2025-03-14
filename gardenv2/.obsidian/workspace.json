@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nsa",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -169,7 +168,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "4ced58274228c5cc",
+  "active": "15206d431450f921",
   "lastOpenFiles": [
     "quotes/one-religion.md",
     "quotes/what-parents-warn.md",

@@ -7,7 +7,9 @@
 -->
 <figure {{ with .Get "class" }}class="{{.}}"{{ end -}}>
 	{{- with .Get "link"}}<a href="{{.}}">{{ end -}}
-	<img src="{{ .Get "src" }}"
+		{{ $image := resources.Get (.Get "src") }}
+		{{ $image_small := $image.Resize "700x 75p" }}
+		<img src="{{ $image_small.RelPermalink  }}"
 	     {{- with .Get "mouse" }} title="{{.}}"{{ end -}}
 	     {{- with .Get "alt" }} alt="{{.}}"{{ end -}}
 	     loading="lazy"
@@ -19,3 +21,12 @@
 	</figcaption>
 	{{- end -}}
 </figure>
+
+<!--<figure {{ with .Get "class" }}class="{{.}}"{{ end -}}>
+  {{- with .Get "link"}}<a href="{{.}}">{{ end -}}
+    {{ with resources.Get (.Get "src") }}
+      {{ with .Resize "500x" }}
+        <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">
+      {{ end }}
+    {{ end }}
+</figure>-->

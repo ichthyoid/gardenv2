@@ -16,10 +16,27 @@
                 "file": "_index.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "_index"
+            }
+          },
+          {
+            "id": "30482c314228d3f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "quotes/SO-few.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SO-few"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -38,8 +55,11 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
-              }
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
@@ -48,13 +68,15 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "so few",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           },
           {
@@ -62,10 +84,13 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -85,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_index.md",
+                "file": "quotes/SO-few.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -93,7 +118,9 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SO-few"
             }
           },
           {
@@ -102,10 +129,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_index.md",
+                "file": "quotes/SO-few.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SO-few"
             }
           },
           {
@@ -115,8 +144,12 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
-              }
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
             }
           },
           {
@@ -125,8 +158,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_index.md"
-              }
+                "file": "quotes/SO-few.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SO-few"
             }
           }
         ]
@@ -146,8 +184,22 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "daf6f7a2a6c45fe9",
+  "active": "30482c314228d3f8",
   "lastOpenFiles": [
+    "quotes/special-occasions-only.md",
+    "quotes/why-do-math.md",
+    "quotes/what-i-truly-want.md",
+    "quotes/i-am-so-full-of-smart.md",
+    "quotes/uppy-uppy.md",
+    "quotes/anyway.md",
+    "quotes/the-fungus.md",
+    "quotes/true-wisdom.md",
+    "quotes/fergalicious.md",
+    "quotes/yeet.md",
+    "quotes/gateway-drug.md",
+    "quotes/eggies-eggies-eggies.md",
+    "quotes/my-brain.md",
+    "quotes/SO-few.md",
     "about.md",
     "_index.md",
     "trongle_trongle.md",
@@ -159,20 +211,6 @@
     "quotes/doofen-smut.md",
     "quotes/free-speech.md",
     "quotes/almost-16-hours.md",
-    "quotes/youd-be-amazed.md",
-    "quotes/every-hour.md",
-    "quotes/wasding.md",
-    "quotes/my-brain.md",
-    "quotes/my-base-state.md",
-    "quotes/there-it-is.md",
-    "quotes/chugga-lugga-luggin.md",
-    "quotes/dont-you-want-it.md",
-    "quotes/im-gonna-stand.md",
-    "quotes/fat-cats.md",
-    "quotes/i-won-the-war.md",
-    "quotes/rage-driven-progress.md",
-    "quotes/i-hear-the-screams.md",
-    "quotes/who-do-you-think-we-are.md",
-    "quotes/when-they-cremate-you.md"
+    "quotes/youd-be-amazed.md"
   ]
 }

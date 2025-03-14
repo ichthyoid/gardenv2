@@ -6,4 +6,4 @@ author:
 tags:
   - delulu
 ---
-"I follow and practice on religion, and that's deluluism" - Ryan
+"I follow and practice one religion, and that's deluluism" - Ryan

@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8242d4592c2b8060",
+        "id": "d47201da5e14f2bc",
         "type": "tabs",
         "children": [
           {
-            "id": "b6bf73d6fa6c6077",
+            "id": "55fd5efa0add6950",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -49,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "gov",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,8 +165,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "366c4e1a266264f4",
+  "active": "55fd5efa0add6950",
   "lastOpenFiles": [
+    "quotes/good-governance.md",
     "quotes/my-body-is-a.md",
     "quotes/career-opportunity.md",
     "quotes/walrus-man.md",
@@ -191,7 +192,6 @@
     "quotes/fergalicious.md",
     "quotes/yeet.md",
     "quotes/gateway-drug.md",
-    "quotes/eggies-eggies-eggies.md",
-    "quotes/my-brain.md"
+    "quotes/eggies-eggies-eggies.md"
   ]
 }

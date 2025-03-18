@@ -4,4 +4,4 @@ title: My Body Is A
 author:
   - Makenna
 ---
-"my body is not a temple, it's a dive bar bathroom at best" - Makenna
+"your body is not a temple, it's a dive bar bathroom at best" - Makenna, to Ryan

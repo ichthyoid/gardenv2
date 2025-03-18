@@ -1,10 +1,14 @@
 {{ if or .Next .Prev -}}
 <div id="nextprev">
 {{- with .Prev }}
-<a href="{{ .RelPermalink}}"><div id="prevart">Previous:<br>{{.Title}}</div></a>
+<div id="prevart"><a href="{{ .RelPermalink}}">< {{.Title}}</a></div>
 {{ end -}}
+<div id="center">
+<div id="authors">{{ partial "authors.html" . }}</div>
+<div id="tags">{{ partial "tags.html" . }}</div>
+</div>
 {{- with .Next -}}
-<a href="{{ .RelPermalink}}"><div id="nextart">Next:<br>{{.Title}}</div></a>
+<div id="nextart"><a href="{{ .RelPermalink}}">{{.Title}} ></a></div>
 {{ end -}}
 </div>
 {{ end -}}

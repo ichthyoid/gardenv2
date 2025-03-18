@@ -5,7 +5,7 @@ title: Home
 
 {{< johnvertisement >}}
 
-{{< img src="jan1.png" alt="jan the cat">}}
+{{< img src="images/jan1.png" alt="jan the cat">}}
 
 [TRONGLE TRONGLE](/posts/trongle_trongle)
 

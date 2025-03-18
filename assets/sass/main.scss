@@ -1,20 +1,32 @@
 $border-color: #111;
 $border-size: 2px;
-$box-color: #f2f2f2;
+$box-color: #ececec;
 $text-color: #111;
 $margin-vertical: 3px;
 $margin-horizontal: 3px;
 $margin-outer: 10px;
 
+@font-face {
+  font-family: 'cmu_serifroman';
+  src: url('/fonts/cmunrm-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
   width: 800px;
   margin: 0 auto;
-  font-family: sans-serif;
+  font-family: 'cmu_serifroman';
   max-width: 100% ;
+  background-image:url('/images/stars.png');
+  background-attachment:local;
 }
 
 article, header, footer, nav ul, #topbar {
-  padding: 3px 5px;
+  padding-top: 3px;
+  padding-right: 20px;
+  padding-bottom: 3px;
+  padding-left: 20px;
   background: $box-color;
   border: $border-size solid $border-color;
   color: $text-color;
@@ -22,6 +34,9 @@ article, header, footer, nav ul, #topbar {
   margin-top: 3px;
   margin-left: $margin-outer;
   margin-right: $margin-outer;
+  border-radius: 8px;
+  border-color: #6a98c8;
+  color: #19416c;
 }
 
 nav ul {
@@ -71,8 +86,12 @@ img {
     margin-bottom: 1em;
     margin-left: -1.1em;
     margin-right: 1em;
-	padding: 5px 5px;
-	background: #fff;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+	  background: #fff;
+    border-radius: 5px;
   }
 }
 

@@ -4,12 +4,12 @@ title = 'CATS'
 tags = ['cats']
 +++
 # BESTEST BOY
-{{< img src="jan5.png" alt="jan outside">}}
+{{< img src="images/jan5.png" alt="jan outside">}}
 # Kashi
-{{< img src="kashy.png" alt="kashi laying down">}}
+{{< img src="images/kashy.png" alt="kashi laying down">}}
 # Kashi and Miku
-{{< img src="cozy.png" alt="kashi and miku sleeping">}}
+{{< img src="images/cozy.png" alt="kashi and miku sleeping">}}
 # Bug
-{{< img src="bugbox.png" alt="bug in a box">}}
+{{< img src="images/bugbox.png" alt="bug in a box">}}
 # Wheezy
-{{< img src="wheezy.png" alt="wheezy in the sun">}}
+{{< img src="images/wheezy.png" alt="wheezy in the sun">}}

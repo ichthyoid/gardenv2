@@ -4,4 +4,4 @@ title: Instill Fear
 author:
   - Ryan
 ---
-"I want to instill fear in the heart if the NSA using furbies" - Ryan
+"I want to instill fear in the heart of the NSA using furbies" - Ryan

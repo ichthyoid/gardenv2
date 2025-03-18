@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Clare on Trongled</title>
+    <link>http://localhost:1313/author/clare/</link>
+    <description>Recent content in Clare on Trongled</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 13 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/author/clare/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gateway Drug</title>
+      <link>http://localhost:1313/quotes/gateway-drug/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/gateway-drug/</guid>
+      <description>&lt;p&gt;“cocaine is a gateway drug to dirt” - Clare&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Go Bad Place Hurt</title>
+      <link>http://localhost:1313/quotes/go-bad-place-hurt/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/go-bad-place-hurt/</guid>
+      <description>&lt;p&gt;&amp;ldquo;go bad place hurt??? bathroom?&amp;rdquo; - Clare&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Master Manipulator</title>
+      <link>http://localhost:1313/quotes/master-manipulator/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/master-manipulator/</guid>
+      <description>&lt;p&gt;&amp;ldquo;I feel like a master manipulator right now&amp;rdquo; - Clare&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Some Things</title>
+      <link>http://localhost:1313/quotes/some-things/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/some-things/</guid>
+      <description>&lt;p&gt;&amp;ldquo;I know some things&amp;hellip; not many&amp;rdquo; - Clare&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

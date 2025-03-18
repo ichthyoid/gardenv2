@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Chaos on Trongled</title>
+    <link>http://localhost:1313/tags/chaos/</link>
+    <description>Recent content in Chaos on Trongled</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/chaos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TRONGLE TRONGLE</title>
+      <link>http://localhost:1313/posts/trongle_trongle/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/trongle_trongle/</guid>
+      <description>&lt;p&gt;trongle trongle trongle trongle&lt;/p&gt;&#xA;&#xD;&#xA;&lt;figure &gt;&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;&#x9;&#x9;&lt;img src=&#34;http://localhost:1313/images/bermuda-triangle_hu_7605f3b85d070711.png&#34; alt=&#34;bermuda trongle&#34;loading=&#34;lazy&#34;&#xD;&#xA;&#x9;&gt;&lt;/figure&gt;</description>
+    </item>
+  </channel>
+</rss>

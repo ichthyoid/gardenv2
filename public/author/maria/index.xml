@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Maria on Trongled</title>
+    <link>http://localhost:1313/author/maria/</link>
+    <description>Recent content in Maria on Trongled</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 14 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/author/maria/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contra Versy</title>
+      <link>http://localhost:1313/quotes/contra-versy/</link>
+      <pubDate>Fri, 14 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/contra-versy/</guid>
+      <description>&lt;p&gt;&amp;ldquo;I&amp;rsquo;ll put anything in my body, except for contrabassoon. too controversial&amp;rdquo; - Maria&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SO Few</title>
+      <link>http://localhost:1313/quotes/so-few/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/so-few/</guid>
+      <description>&lt;p&gt;“I’ve starved SO FEW horses that I have 24 black orchids!” - Maria&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Special Occasions Only</title>
+      <link>http://localhost:1313/quotes/special-occasions-only/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/special-occasions-only/</guid>
+      <description>&lt;p&gt;“on special occasions I like to starve horses to death” - Maria&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why Do Math</title>
+      <link>http://localhost:1313/quotes/why-do-math/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/why-do-math/</guid>
+      <description>&lt;p&gt;“why do math when you could just starve a horse to death?” - Maria&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

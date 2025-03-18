@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Unknown on Trongled</title>
+    <link>http://localhost:1313/author/unknown/</link>
+    <description>Recent content in Unknown on Trongled</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 13 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/author/unknown/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chickens Dying</title>
+      <link>http://localhost:1313/quotes/chickens-dying/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/chickens-dying/</guid>
+      <description>&lt;p&gt;&amp;ldquo;let me show you videos of chickens dying&amp;rdquo; - unknown, msu music building&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Debressy Wessy</title>
+      <link>http://localhost:1313/quotes/debressy-wessy/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/debressy-wessy/</guid>
+      <description>&lt;p&gt;&amp;ldquo;I&amp;rsquo;m a little depressy wessy&amp;rdquo; - unknown, MSU music building&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hair Shears</title>
+      <link>http://localhost:1313/quotes/hair-shears/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/hair-shears/</guid>
+      <description>&lt;p&gt;&amp;ldquo;she&amp;rsquo;s got hair shears, so she&amp;rsquo;s like &amp;lsquo;give me a youtube video and I got it&amp;rsquo;&amp;rdquo; - unknown msu music building&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Not the Same Thing</title>
+      <link>http://localhost:1313/quotes/not-the-same-thing/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/not-the-same-thing/</guid>
+      <description>&lt;p&gt;&amp;ldquo;troubleshooting a body is not like troubleshooting a computer&amp;rdquo; - unknown&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Our Own Watergate</title>
+      <link>http://localhost:1313/quotes/our-own-watergate/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/our-own-watergate/</guid>
+      <description>&lt;p&gt;&amp;ldquo;it&amp;rsquo;s our own personal watergate and we don&amp;rsquo;t even need to climb through a window&amp;rdquo; - unknown, dream&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The United States</title>
+      <link>http://localhost:1313/quotes/the-united-states/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/quotes/the-united-states/</guid>
+      <description>&lt;p&gt;&amp;ldquo;the united states is a pile of trash we keep throwing money at&amp;rdquo; - unknown, music theory class&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

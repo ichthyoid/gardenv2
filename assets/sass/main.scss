@@ -56,7 +56,10 @@ nav ul {
 }
 
 #image {
-    margin: 0;
+    margin-top: $margin-vertical;
+    margin-bottom: $margin-vertical;
+    margin-left: 0;
+    margin-right: 0;
     padding: 0;
 }
 

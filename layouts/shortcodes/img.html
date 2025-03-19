@@ -8,7 +8,7 @@
 <figure id="image" {{ with .Get "class" }}class="{{.}}"{{ end -}}>
 	{{- with .Get "link"}}<a href="{{.}}">{{ end -}}
 		{{ $image := resources.Get (.Get "src") }}
-		{{ $image_small := $image.Resize "700x 75p" }}
+		{{ $image_small := $image.Resize "732x 75p" }}
 		<img src="{{ $image_small.RelPermalink  }}"
 	     {{- with .Get "mouse" }} title="{{.}}"{{ end -}}
 	     {{- with .Get "alt" }} alt="{{.}}"{{ end -}}

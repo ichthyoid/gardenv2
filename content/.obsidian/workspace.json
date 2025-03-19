@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d47201da5e14f2bc",
+        "id": "73176b66ef6e4482",
         "type": "tabs",
         "children": [
           {
-            "id": "55fd5efa0add6950",
+            "id": "9eaf2287062ab5c0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/official-replacements.md",
+                "file": "quotes/overrated.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "official-replacements"
+              "title": "overrated"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "repla",
+                "query": "dorn",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -169,10 +169,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "55fd5efa0add6950",
+  "active": "9eaf2287062ab5c0",
   "lastOpenFiles": [
-    "posts/stars.md",
+    "quotes/marie-no-why.md",
+    "quotes/refined-palate.md",
     "posts/official-replacements.md",
+    "posts/stars.md",
     "posts/place-of-spiders.md",
     "posts/trongle.md",
     "posts/should-i-selfhost.md",
@@ -194,8 +196,6 @@
     "quotes/SO-few.md",
     "quotes/special-occasions-only.md",
     "quotes/why-do-math.md",
-    "quotes/what-i-truly-want.md",
-    "quotes/i-am-so-full-of-smart.md",
-    "quotes/uppy-uppy.md"
+    "quotes/what-i-truly-want.md"
   ]
 }

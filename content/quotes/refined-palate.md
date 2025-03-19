@@ -5,6 +5,6 @@ author:
   - Ryan
   - Max
 ---
-"we've got a refined palate for suffering" - Maz
+"we've got a refined palate for suffering" - Max
 
-"well you've seen my exes" - ryan
+"well you've seen my exes" - Ryan

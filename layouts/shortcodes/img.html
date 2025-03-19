@@ -5,7 +5,7 @@
 	caption: caption
 	mouse: what the image says when moused over ("title" in HTML)
 -->
-<figure {{ with .Get "class" }}class="{{.}}"{{ end -}}>
+<figure id="image" {{ with .Get "class" }}class="{{.}}"{{ end -}}>
 	{{- with .Get "link"}}<a href="{{.}}">{{ end -}}
 		{{ $image := resources.Get (.Get "src") }}
 		{{ $image_small := $image.Resize "700x 75p" }}

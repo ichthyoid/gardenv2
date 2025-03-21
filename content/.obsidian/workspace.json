@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "73176b66ef6e4482",
+        "id": "d0a3c99b77cb2cb8",
         "type": "tabs",
         "children": [
           {
-            "id": "9eaf2287062ab5c0",
+            "id": "caf30f3dbcaf7d9c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/overrated.md",
+                "file": "quotes/holy-trinity.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "overrated"
+              "title": "holy-trinity"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "dorn",
+                "query": "tri",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -169,8 +169,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9eaf2287062ab5c0",
+  "active": "caf30f3dbcaf7d9c",
   "lastOpenFiles": [
+    "quotes/holy-trinity.md",
+    "quotes/overrated.md",
     "quotes/marie-no-why.md",
     "quotes/refined-palate.md",
     "posts/official-replacements.md",
@@ -194,8 +196,6 @@
     "posts/CATS.md",
     "about.md",
     "quotes/SO-few.md",
-    "quotes/special-occasions-only.md",
-    "quotes/why-do-math.md",
-    "quotes/what-i-truly-want.md"
+    "quotes/special-occasions-only.md"
   ]
 }

@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d0a3c99b77cb2cb8",
+        "id": "a57a58aba1dcdad6",
         "type": "tabs",
         "children": [
           {
-            "id": "caf30f3dbcaf7d9c",
+            "id": "0df0923f8b6f067f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "quotes/a-sure-bet.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "a-sure-bet"
+              "title": "New tab"
             }
           }
         ]
@@ -169,10 +165,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "caf30f3dbcaf7d9c",
+  "active": "0df0923f8b6f067f",
   "lastOpenFiles": [
-    "quotes/precipitation.md",
     "quotes/a-sure-bet.md",
+    "quotes/precipitation.md",
     "quotes/duality-of-man.md",
     "quotes/campaigning.md",
     "quotes/spurious-accusations.md",

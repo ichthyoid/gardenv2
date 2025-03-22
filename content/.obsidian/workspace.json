@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/holy-trinity.md",
+                "file": "quotes/a-sure-bet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "holy-trinity"
+              "title": "a-sure-bet"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tri",
+                "query": "a sure",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,6 +171,13 @@
   },
   "active": "caf30f3dbcaf7d9c",
   "lastOpenFiles": [
+    "quotes/precipitation.md",
+    "quotes/a-sure-bet.md",
+    "quotes/duality-of-man.md",
+    "quotes/campaigning.md",
+    "quotes/spurious-accusations.md",
+    "quotes/skill-check.md",
+    "quotes/watergate.md",
     "quotes/holy-trinity.md",
     "quotes/overrated.md",
     "quotes/marie-no-why.md",
@@ -189,13 +196,6 @@
     "quotes/walrus-man.md",
     "posts/walrus-man.md",
     "quotes/one-religion.md",
-    "_index.md",
-    "quotes/instill-fear.md",
-    "quotes/one-or-the-other.md",
-    "quotes/domain-expansion.md",
-    "posts/CATS.md",
-    "about.md",
-    "quotes/SO-few.md",
-    "quotes/special-occasions-only.md"
+    "_index.md"
   ]
 }

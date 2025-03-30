@@ -1,0 +1,197 @@
+{
+  "main": {
+    "id": "a546bc7b329c981e",
+    "type": "split",
+    "children": [
+      {
+        "id": "a57a58aba1dcdad6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0df0923f8b6f067f",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fee69431fa04a3e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c4a90b52249b02b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "15206d431450f921",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "366c4e1a266264f4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "a sure",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0475191ef7294ea5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 306.5
+  },
+  "right": {
+    "id": "218c3c42ebb70eef",
+    "type": "split",
+    "children": [
+      {
+        "id": "7c8d82a7e8facd40",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cce15d3fd16dc4d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "quotes/SO-few.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for SO-few"
+            }
+          },
+          {
+            "id": "7649f0e96c640bcb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "quotes/SO-few.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SO-few"
+            }
+          },
+          {
+            "id": "6fa0cc87f65490f6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "df4ce72689f7ad58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "quotes/SO-few.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of SO-few"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "0df0923f8b6f067f",
+  "lastOpenFiles": [
+    "quotes/a-sure-bet.md",
+    "quotes/precipitation.md",
+    "quotes/duality-of-man.md",
+    "quotes/campaigning.md",
+    "quotes/spurious-accusations.md",
+    "quotes/skill-check.md",
+    "quotes/watergate.md",
+    "quotes/holy-trinity.md",
+    "quotes/overrated.md",
+    "quotes/marie-no-why.md",
+    "quotes/refined-palate.md",
+    "posts/official-replacements.md",
+    "posts/stars.md",
+    "posts/place-of-spiders.md",
+    "posts/trongle.md",
+    "posts/should-i-selfhost.md",
+    "quotes/_index.md",
+    "posts/trongle_trongle.md",
+    "posts/tone-rows.md",
+    "quotes/good-governance.md",
+    "quotes/my-body-is-a.md",
+    "quotes/career-opportunity.md",
+    "quotes/walrus-man.md",
+    "posts/walrus-man.md",
+    "quotes/one-religion.md",
+    "_index.md"
+  ]
+}

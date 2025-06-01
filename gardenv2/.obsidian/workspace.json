@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a57a58aba1dcdad6",
+        "id": "56f381d8d3276ab4",
         "type": "tabs",
         "children": [
           {
-            "id": "0df0923f8b6f067f",
+            "id": "72712f6b94afab7e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "posts/CATS.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "CATS"
             }
           }
         ]
@@ -49,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "a sure",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -70,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -165,8 +168,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0df0923f8b6f067f",
+  "active": "72712f6b94afab7e",
   "lastOpenFiles": [
+    "posts/CATS.md",
     "quotes/a-sure-bet.md",
     "quotes/precipitation.md",
     "quotes/duality-of-man.md",
@@ -191,7 +195,6 @@
     "quotes/career-opportunity.md",
     "quotes/walrus-man.md",
     "posts/walrus-man.md",
-    "quotes/one-religion.md",
-    "_index.md"
+    "quotes/one-religion.md"
   ]
 }

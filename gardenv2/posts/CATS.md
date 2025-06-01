@@ -13,3 +13,5 @@ tags = ['cats']
 {{< img src="images/bugbox.png" alt="bug in a box">}}
 # Wheezy
 {{< img src="images/wheezy.png" alt="wheezy in the sun">}}
+# Kippy
+{{< img src="images/kippy.png" alt="kippy cat">}}

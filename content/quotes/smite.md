@@ -4,4 +4,4 @@ title: Smite
 author:
   - Ryan
 ---
-"taco bell just tride to smite me" - Ryan
+"taco bell just tried to smite me" - Ryan

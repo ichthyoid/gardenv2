@@ -9,6 +9,6 @@ title: Home
 
 [TRONGLE TRONGLE](/posts/trongle_trongle)
 
-Hi! Welcome to my new digital garden! Stay a while and pet the [cats](/posts/cats) :)
+Hi! Welcome to my new digital garden! Stay a while and pet the [cats](/cats) :)
 
 # Topics

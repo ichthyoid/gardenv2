@@ -1,8 +1,6 @@
-+++
-date = '2025-03-14T12:48:45-04:00'
-title = 'CATS'
-tags = ['cats']
-+++
+---
+title: Cats
+---
 # BESTEST BOY
 {{< img src="images/jan5.png" alt="jan outside">}}
 # Kashi
@@ -15,3 +13,4 @@ tags = ['cats']
 {{< img src="images/wheezy.png" alt="wheezy in the sun">}}
 # Kippy
 {{< img src="images/kippy.png" alt="kippy cat">}}
+# All

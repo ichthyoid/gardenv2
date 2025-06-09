@@ -2,7 +2,7 @@
 date: 2025-06-02
 title: Kippy
 author:
- - Max
+ - Clare
 tags:
  - Kippy
  - cats

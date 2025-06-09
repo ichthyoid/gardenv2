@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a57a58aba1dcdad6",
+        "id": "b7337cf1ea8fb13c",
         "type": "tabs",
         "children": [
           {
-            "id": "0df0923f8b6f067f",
+            "id": "281a8870fdd30ca9",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -165,7 +165,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0df0923f8b6f067f",
+  "active": "281a8870fdd30ca9",
   "lastOpenFiles": [
     "quotes/a-sure-bet.md",
     "quotes/precipitation.md",

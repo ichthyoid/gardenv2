@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/smite.md",
+                "file": "quotes/reasonable-response.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "smite"
+              "title": "reasonable-response"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "taco",
+                "query": "wis",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,6 +171,14 @@
   },
   "active": "281a8870fdd30ca9",
   "lastOpenFiles": [
+    "quotes/new-unlock.md",
+    "quotes/higher-authority.md",
+    "quotes/humility.md",
+    "quotes/reasonable-response.md",
+    "quotes/healthy-choices.md",
+    "quotes/helicopter-deity.md",
+    "quotes/8-giss.md",
+    "quotes/smite.md",
     "quotes/a-sure-bet.md",
     "quotes/precipitation.md",
     "quotes/duality-of-man.md",
@@ -188,14 +196,6 @@
     "posts/trongle.md",
     "posts/should-i-selfhost.md",
     "quotes/_index.md",
-    "posts/trongle_trongle.md",
-    "posts/tone-rows.md",
-    "quotes/good-governance.md",
-    "quotes/my-body-is-a.md",
-    "quotes/career-opportunity.md",
-    "quotes/walrus-man.md",
-    "posts/walrus-man.md",
-    "quotes/one-religion.md",
-    "_index.md"
+    "posts/trongle_trongle.md"
   ]
 }

@@ -1,7 +1,7 @@
 ---
 date: 2025-06-15
 title: "Swayin' and Prayin': Thoughts on Linux DEs"
-draft: false
+draft: true
 author:
   - Max
 ---

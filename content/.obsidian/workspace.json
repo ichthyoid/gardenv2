@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b7337cf1ea8fb13c",
+        "id": "8f62329260a3989f",
         "type": "tabs",
         "children": [
           {
-            "id": "281a8870fdd30ca9",
+            "id": "476e9f95fb53f030",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -168,25 +168,26 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "281a8870fdd30ca9",
+  "active": "476e9f95fb53f030",
   "lastOpenFiles": [
     "posts/jellyfin-adventures.md",
-    "posts/swayin-and-prayin.md",
-    "posts/Untitled.md",
-    "posts/place-of-spiders.md",
-    "posts/should-i-selfhost.md",
-    "posts/android-linux-terminal.md",
-    "_index.md",
-    "posts/official-replacements.md",
     "posts/2025-03-12-meow.md",
-    "posts/_index.md",
-    "cats/bug.md",
-    "posts/trongle_trongle.md",
-    "posts/trongle.md",
     "posts/tone-rows.md",
-    "posts/stars.md",
     "quotes/domitable.md",
+    "posts/swayin-and-prayin.md",
+    "posts/stars.md",
+    "posts/should-i-selfhost.md",
+    "posts/place-of-spiders.md",
+    "posts/official-replacements.md",
+    "posts/android-linux-terminal.md",
+    "posts/trongle_trongle.md",
+    "cats/jantonio.md",
+    "cats/kashi.md",
+    "cats/bug.md",
+    "cats/_index.md",
+    "quotes/palindrome.md",
     "quotes/8-giss.md",
+    "quotes/180-american-dollars.md",
     "quotes/reasonable-response.md",
     "quotes/new-unlock.md",
     "quotes/higher-authority.md",
@@ -194,7 +195,6 @@
     "quotes/healthy-choices.md",
     "quotes/helicopter-deity.md",
     "quotes/smite.md",
-    "quotes/a-sure-bet.md",
-    "quotes/precipitation.md"
+    "quotes/a-sure-bet.md"
   ]
 }

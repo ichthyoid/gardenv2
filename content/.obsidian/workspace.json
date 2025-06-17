@@ -11,14 +11,10 @@
             "id": "476e9f95fb53f030",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "posts/tone-rows.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "tone-rows"
+              "title": "New tab"
             }
           }
         ]
@@ -168,21 +164,24 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "15206d431450f921",
+  "active": "476e9f95fb53f030",
   "lastOpenFiles": [
+    "posts/swayin-and-prayin.md",
+    "quotes/palindrome.md",
+    "posts/jellyfin-adventures.md",
+    "posts/2025-03-12-meow.md",
+    "posts/tone-rows.md",
+    "quotes/domitable.md",
     "posts/stars.md",
     "posts/should-i-selfhost.md",
     "posts/place-of-spiders.md",
     "posts/official-replacements.md",
     "posts/android-linux-terminal.md",
-    "posts/2025-03-12-meow.md",
-    "posts/tone-rows.md",
     "posts/trongle_trongle.md",
     "cats/jantonio.md",
     "cats/kashi.md",
     "cats/bug.md",
     "cats/_index.md",
-    "quotes/palindrome.md",
     "quotes/8-giss.md",
     "quotes/180-american-dollars.md",
     "quotes/reasonable-response.md",
@@ -192,9 +191,6 @@
     "quotes/healthy-choices.md",
     "quotes/helicopter-deity.md",
     "quotes/smite.md",
-    "quotes/a-sure-bet.md",
-    "quotes/precipitation.md",
-    "quotes/duality-of-man.md",
-    "quotes/campaigning.md"
+    "quotes/a-sure-bet.md"
   ]
 }

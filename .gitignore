@@ -3,3 +3,4 @@ public
 resources
 *.swp
 content/.obsidian
+content/.obsidian/*

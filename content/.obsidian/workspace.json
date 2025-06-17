@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b7337cf1ea8fb13c",
+        "id": "8f62329260a3989f",
         "type": "tabs",
         "children": [
           {
-            "id": "281a8870fdd30ca9",
+            "id": "476e9f95fb53f030",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/reasonable-response.md",
+                "file": "posts/tone-rows.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "reasonable-response"
+              "title": "tone-rows"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "wis",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -169,33 +168,33 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "281a8870fdd30ca9",
+  "active": "15206d431450f921",
   "lastOpenFiles": [
+    "posts/stars.md",
+    "posts/should-i-selfhost.md",
+    "posts/place-of-spiders.md",
+    "posts/official-replacements.md",
+    "posts/android-linux-terminal.md",
+    "posts/2025-03-12-meow.md",
+    "posts/tone-rows.md",
+    "posts/trongle_trongle.md",
+    "cats/jantonio.md",
+    "cats/kashi.md",
+    "cats/bug.md",
+    "cats/_index.md",
+    "quotes/palindrome.md",
+    "quotes/8-giss.md",
+    "quotes/180-american-dollars.md",
+    "quotes/reasonable-response.md",
     "quotes/new-unlock.md",
     "quotes/higher-authority.md",
     "quotes/humility.md",
-    "quotes/reasonable-response.md",
     "quotes/healthy-choices.md",
     "quotes/helicopter-deity.md",
-    "quotes/8-giss.md",
     "quotes/smite.md",
     "quotes/a-sure-bet.md",
     "quotes/precipitation.md",
     "quotes/duality-of-man.md",
-    "quotes/campaigning.md",
-    "quotes/spurious-accusations.md",
-    "quotes/skill-check.md",
-    "quotes/watergate.md",
-    "quotes/holy-trinity.md",
-    "quotes/overrated.md",
-    "quotes/marie-no-why.md",
-    "quotes/refined-palate.md",
-    "posts/official-replacements.md",
-    "posts/stars.md",
-    "posts/place-of-spiders.md",
-    "posts/trongle.md",
-    "posts/should-i-selfhost.md",
-    "quotes/_index.md",
-    "posts/trongle_trongle.md"
+    "quotes/campaigning.md"
   ]
 }

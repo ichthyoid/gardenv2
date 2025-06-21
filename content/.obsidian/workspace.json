@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/cinema.md",
+                "file": "quotes/chomsky.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cinema"
+              "title": "chomsky"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "jason",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -171,8 +170,12 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/chugga-lugga-luggin.md",
+    "quotes/relapsing.md",
+    "quotes/chomsky.md",
+    "quotes/journalistic-challenges.md",
+    "quotes/cursed.md",
     "quotes/cinema.md",
+    "quotes/chugga-lugga-luggin.md",
     "quotes/kinky.md",
     "quotes/one-way-to-find-out.md",
     "quotes/respect.md",
@@ -192,10 +195,6 @@
     "quotes/domitable.md",
     "posts/swayin-and-prayin.md",
     "posts/jellyfin-adventures.md",
-    "quotes/palindrome.md",
-    "posts/tone-rows.md",
-    "posts/stars.md",
-    "posts/should-i-selfhost.md",
-    "posts/place-of-spiders.md"
+    "quotes/palindrome.md"
   ]
 }

@@ -2,6 +2,6 @@
 date: 2025-06-21
 title: Chomsky
 author:
-  - Ryan
+  - Peter
 ---
-"she nibble on my chomps until i sky" - peter
+"she nibble on my chomps until i sky" - Peter

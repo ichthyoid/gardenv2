@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/chomsky.md",
+                "file": "quotes/holy-gospel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "chomsky"
+              "title": "holy-gospel"
             }
           }
         ]
@@ -170,15 +170,17 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/relapsing.md",
+    "quotes/respect.md",
+    "quotes/holy-gospel.md",
+    "quotes/precipitation.md",
     "quotes/chomsky.md",
+    "quotes/relapsing.md",
     "quotes/journalistic-challenges.md",
     "quotes/cursed.md",
     "quotes/cinema.md",
     "quotes/chugga-lugga-luggin.md",
     "quotes/kinky.md",
     "quotes/one-way-to-find-out.md",
-    "quotes/respect.md",
     "quotes/8-giss.md",
     "quotes/dr-dipshit.md",
     "quotes/foundations.md",
@@ -193,8 +195,6 @@
     "posts/2025-03-12-meow.md",
     "posts/_index.md",
     "quotes/domitable.md",
-    "posts/swayin-and-prayin.md",
-    "posts/jellyfin-adventures.md",
-    "quotes/palindrome.md"
+    "posts/swayin-and-prayin.md"
   ]
 }

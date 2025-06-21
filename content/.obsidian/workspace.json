@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/one-way-to-find-out.md",
+                "file": "quotes/kinky.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "one-way-to-find-out"
+              "title": "kinky"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "kink",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -170,12 +171,12 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/respect.md",
     "quotes/one-way-to-find-out.md",
+    "quotes/respect.md",
     "quotes/8-giss.md",
     "quotes/dr-dipshit.md",
     "quotes/foundations.md",
-    "quotes/Kinky.md",
+    "quotes/kinky.md",
     "quotes/the-fish-enigma.md",
     "quotes/puppet.md",
     "quotes/10000000000.md",

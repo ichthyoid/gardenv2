@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/at-my-trial.md",
+                "file": "quotes/one-way-to-find-out.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "at-my-trial"
+              "title": "one-way-to-find-out"
             }
           }
         ]
@@ -170,7 +170,19 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
+    "quotes/respect.md",
+    "quotes/one-way-to-find-out.md",
     "quotes/8-giss.md",
+    "quotes/dr-dipshit.md",
+    "quotes/foundations.md",
+    "quotes/Kinky.md",
+    "quotes/the-fish-enigma.md",
+    "quotes/puppet.md",
+    "quotes/10000000000.md",
+    "quotes/a-different-story.md",
+    "quotes/a-deep-cut.md",
+    "quotes/180-american-dollars.md",
+    "quotes/_index.md",
     "quotes/at-my-trial.md",
     "posts/2025-03-12-meow.md",
     "posts/_index.md",
@@ -183,18 +195,6 @@
     "posts/should-i-selfhost.md",
     "posts/place-of-spiders.md",
     "posts/official-replacements.md",
-    "posts/android-linux-terminal.md",
-    "posts/trongle_trongle.md",
-    "cats/jantonio.md",
-    "cats/kashi.md",
-    "cats/bug.md",
-    "cats/_index.md",
-    "quotes/180-american-dollars.md",
-    "quotes/reasonable-response.md",
-    "quotes/new-unlock.md",
-    "quotes/higher-authority.md",
-    "quotes/humility.md",
-    "quotes/healthy-choices.md",
-    "quotes/helicopter-deity.md"
+    "posts/android-linux-terminal.md"
   ]
 }

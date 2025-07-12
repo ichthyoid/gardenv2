@@ -6,4 +6,4 @@ author:
 tags:
   - diabolical
 ---
-"call jumbo for some rubber ears cause I won't listen" - Ryan
+"call dumbo for some rubber ears cause I won't listen" - Ryan

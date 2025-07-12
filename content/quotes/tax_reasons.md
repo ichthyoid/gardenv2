@@ -1,5 +1,5 @@
 ---
-date: 2025-06-11
+date: 2025-07-11
 title: Tax Reasons
 author:
   - Ryan

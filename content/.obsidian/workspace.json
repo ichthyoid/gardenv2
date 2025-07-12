@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/holy-gospel.md",
+                "file": "quotes/linguistic_drawl.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "holy-gospel"
+              "title": "linguistic_drawl"
             }
           }
         ]
@@ -170,31 +170,31 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/respect.md",
+    "quotes/linguistic_drawl 1.md",
+    "quotes/linguistic_drawl.md",
+    "quotes/the_one_quote.md",
+    "quotes/star.md",
+    "quotes/farm_boy.md",
+    "quotes/instrument.md",
+    "quotes/like-troy-bolton.md",
+    "quotes/better_aang.md",
+    "quotes/sound_muppet.md",
+    "quotes/for_the_sewers.md",
+    "quotes/dorito_shoe.md",
+    "quotes/diabolical_9.md",
+    "quotes/diabolical_10.md",
+    "quotes/catholic_cardinal.md",
+    "quotes/diabolical_8.md",
+    "quotes/diabolical_7.md",
+    "quotes/diabolical_6.md",
+    "quotes/diabolical_5.md",
+    "quotes/diabolical_4.md",
+    "quotes/diabolical_2.md",
+    "quotes/diabolical_3.md",
+    "quotes/diabolical_1.md",
+    "quotes/tax_reasons.md",
     "quotes/holy-gospel.md",
-    "quotes/precipitation.md",
-    "quotes/chomsky.md",
-    "quotes/relapsing.md",
-    "quotes/journalistic-challenges.md",
-    "quotes/cursed.md",
-    "quotes/cinema.md",
-    "quotes/chugga-lugga-luggin.md",
-    "quotes/kinky.md",
-    "quotes/one-way-to-find-out.md",
-    "quotes/8-giss.md",
-    "quotes/dr-dipshit.md",
-    "quotes/foundations.md",
-    "quotes/the-fish-enigma.md",
-    "quotes/puppet.md",
-    "quotes/10000000000.md",
-    "quotes/a-different-story.md",
-    "quotes/a-deep-cut.md",
-    "quotes/180-american-dollars.md",
-    "quotes/_index.md",
-    "quotes/at-my-trial.md",
-    "posts/2025-03-12-meow.md",
-    "posts/_index.md",
-    "quotes/domitable.md",
-    "posts/swayin-and-prayin.md"
+    "quotes/respect.md",
+    "quotes/precipitation.md"
   ]
 }

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/diabolical_10.md",
+                "file": "quotes/juggling.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "diabolical_10"
+              "title": "juggling"
             }
           }
         ]
@@ -40,7 +40,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
@@ -170,23 +170,23 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/diabolical_9.md",
     "quotes/diabolical_10.md",
+    "quotes/catholic_cardinal.md",
+    "quotes/linguistic_drawl.md",
+    "quotes/dorito_shoe.md",
+    "quotes/for_the_sewers.md",
+    "quotes/farm_boy.md",
+    "quotes/star.md",
+    "quotes/the_one_quote.md",
+    "quotes/better_aang.md",
+    "quotes/sound_muppet.md",
+    "quotes/instrument.md",
+    "quotes/diabolical_9.md",
     "quotes/diabolical_6.md",
     "quotes/diabolical_7.md",
     "quotes/diabolical_8.md",
-    "quotes/linguistic_drawl.md",
     "quotes/linguistic_drawl 1.md",
-    "quotes/the_one_quote.md",
-    "quotes/star.md",
-    "quotes/farm_boy.md",
-    "quotes/instrument.md",
     "quotes/like-troy-bolton.md",
-    "quotes/better_aang.md",
-    "quotes/sound_muppet.md",
-    "quotes/for_the_sewers.md",
-    "quotes/dorito_shoe.md",
-    "quotes/catholic_cardinal.md",
     "quotes/diabolical_5.md",
     "quotes/diabolical_4.md",
     "quotes/diabolical_2.md",

@@ -4,4 +4,4 @@ title: Tax Reasons
 author:
   - Ryan
 ---
-"The answer is yes elliot, but only for tax reasons" - Ryan
+"The answer is yes elliott, but only for tax reasons" - Ryan

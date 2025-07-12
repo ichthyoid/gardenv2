@@ -6,4 +6,4 @@ author:
 tags:
   - diabolical
 ---
-"there's cooked and foie gras and you're ???" - Ryan
+"there's cooked and foie gras and you're the latter" - Ryan

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/linguistic_drawl.md",
+                "file": "quotes/diabolical_10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "linguistic_drawl"
+              "title": "diabolical_10"
             }
           }
         ]
@@ -170,8 +170,13 @@
   },
   "active": "476e9f95fb53f030",
   "lastOpenFiles": [
-    "quotes/linguistic_drawl 1.md",
+    "quotes/diabolical_9.md",
+    "quotes/diabolical_10.md",
+    "quotes/diabolical_6.md",
+    "quotes/diabolical_7.md",
+    "quotes/diabolical_8.md",
     "quotes/linguistic_drawl.md",
+    "quotes/linguistic_drawl 1.md",
     "quotes/the_one_quote.md",
     "quotes/star.md",
     "quotes/farm_boy.md",
@@ -181,12 +186,7 @@
     "quotes/sound_muppet.md",
     "quotes/for_the_sewers.md",
     "quotes/dorito_shoe.md",
-    "quotes/diabolical_9.md",
-    "quotes/diabolical_10.md",
     "quotes/catholic_cardinal.md",
-    "quotes/diabolical_8.md",
-    "quotes/diabolical_7.md",
-    "quotes/diabolical_6.md",
     "quotes/diabolical_5.md",
     "quotes/diabolical_4.md",
     "quotes/diabolical_2.md",
@@ -194,7 +194,6 @@
     "quotes/diabolical_1.md",
     "quotes/tax_reasons.md",
     "quotes/holy-gospel.md",
-    "quotes/respect.md",
-    "quotes/precipitation.md"
+    "quotes/respect.md"
   ]
 }

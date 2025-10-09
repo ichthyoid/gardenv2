@@ -1,7 +1,0 @@
----
-date: 2025-07-11
-title: Catholic Cardinal
-author:
-  - Ryan
----
-"you're more repressed than a catholic cardinal my dude" - Ryan, to Charlie

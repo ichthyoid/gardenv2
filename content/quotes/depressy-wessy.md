@@ -1,6 +1,6 @@
 ---
 date: 2025-03-13
-title: Debressy Wessy
+title: Depressy Wessy
 author:
   - unknown
 ---

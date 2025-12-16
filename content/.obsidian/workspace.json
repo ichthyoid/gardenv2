@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quotes/practice-room.md",
+                "file": "posts/diy-recording.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "practice-room"
+              "title": "diy-recording"
+            }
+          },
+          {
+            "id": "fe449b6d7fde0536",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "quotes/go-bad-place-hurt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "go-bad-place-hurt"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -169,12 +184,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "476e9f95fb53f030",
+  "active": "fe449b6d7fde0536",
   "lastOpenFiles": [
-    "quotes/space-silicate-2.md",
-    "quotes/practice-room.md",
     "quotes/holy-trinity.md",
-    "quotes/depressy-wessy.md",
+    "quotes/go-bad-place-hurt.md",
+    "quotes/giving-life-worth.md",
+    "quotes/german-system.md",
+    "quotes/gateway-drug.md",
+    "quotes/farmin-clown-points.md",
+    "quotes/final-tally.md",
+    "quotes/existential-crisis.md",
+    "quotes/eggies-eggies-eggies.md",
+    "quotes/dress-codes.md",
+    "quotes/dont-cross-me.md",
     "quotes/contra-versy.md",
     "quotes/club-me.md",
     "quotes/chickens-dying.md",
@@ -184,18 +206,11 @@
     "quotes/anyway.md",
     "quotes/anti-sweaty.md",
     "quotes/alexander-hamilton.md",
-    "quotes/all-frat-boys.md",
     "quotes/acceptable-behavior.md",
     "quotes/a-good-joke.md",
-    "quotes/_index.md",
     "quotes/SO-few.md",
     "quotes/the-united-states.md",
-    "quotes/HOT-FLINT-IN-YOUR-AREA.md",
     "quotes/the-protector.md",
-    "quotes/the-fungus.md",
-    "quotes/the-first-time.md",
-    "quotes/take-heed.md",
-    "quotes/the-burger.md",
-    "quotes/taiko-sticks.md"
+    "quotes/the-fungus.md"
   ]
 }

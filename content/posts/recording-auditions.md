@@ -18,8 +18,6 @@ Find a room that looks clean and does not have any additional noise. Soft object
 **Camera** - Recommended phone camera. For an audition the purpose of recording video is to show it’s you playing. Using a camera with built in audio means you can line up the phone and microphone audio (and then mute the phone audio).
 
 **Video editor** - DaVinci Resolve can be used to sync your video and audio. Some phones record HEVC video that is not supported in the free version, VLC can be used to convert these video files.
-### Networking
-Research local ensembles and find out where they post audition notifications.
 # Resources
  - Classical Recording: A Practical Guide in the Decca Tradition by Caroline Haigh, John Dunkerley, and Mark Rogers
  - Recording Orchestra and Other Classical Music Ensembles by Richard King

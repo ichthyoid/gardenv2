@@ -1,0 +1,4 @@
+{{- $bookmarklet := resources.Get "js/bookmarklet.js" -}}
+{{- with .Get "text" }}
+<a id="bookmarklet" href="{{ $bookmarklet.Permalink }}">{{.}}</a>
+{{ end }}

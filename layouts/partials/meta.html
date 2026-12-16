@@ -2,6 +2,7 @@
 <title>{{ .Page.Title }}</title>
  {{ $style := resources.Get "sass/main.scss" | css.Sass | resources.Minify }}
 <link rel="stylesheet" href="{{ $style.Permalink }}">
+<link rel="font-liscense" href="{{ .Permalink }}fonts/cmu_roman/SIL Open Font License.txt">
 <link rel="icon" type="image/png" href="/icon.png">
 <link rel="shortcut icon" type="image/png" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">

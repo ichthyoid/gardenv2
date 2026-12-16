@@ -1,0 +1,19 @@
+<div data>
+    <p>
+        <label for="target-year">Year:</label>
+        <input id="target-year"\>
+    </p>
+    <p>
+        <label for="ao3-data">Data:</label>
+        <textarea id="ao3-data"></textarea>
+    </p>
+    <p>
+        <button id="confirm" type="button">Calculate</button>
+    </p>
+    {{- $img1 := resources.Get "images/bug.png"}}
+    <img id="img-1" style="display:none" src="{{ $img1.Permalink }}"/>
+    <p id="output-text"></p>
+    <canvas id="canvas-1" width="512", height="512"></canvas>
+    {{- $wrapped := resources.Get "js/wrapped.js"}}
+    <script type="module" src="{{ $wrapped.Permalink }}"></script>
+</div>

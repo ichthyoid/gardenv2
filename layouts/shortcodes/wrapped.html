@@ -5,7 +5,7 @@
     </p>
     <p>
         <label for="ao3-data">Data:</label>
-        <textarea id="ao3-data"></textarea>
+        <textarea id="ao3-data" wrap="off" rows="5" cols="120" style="max-width:99%;min-width:99%;"></textarea>
     </p>
     <p>
         <button id="confirm" type="button">Calculate</button>
@@ -13,7 +13,8 @@
     {{- $img1 := resources.Get "images/bug.png"}}
     <img id="img-1" style="display:none" src="{{ $img1.Permalink }}"/>
     <p id="output-text"></p>
-    <canvas id="canvas-1" width="512", height="512"></canvas>
+    <canvas id="page-1" width="512", height="512" style="max-width:50%;"></canvas>
+    <canvas id="page-2" width="512", height="512" style="max-width:50%;"></canvas>
     {{- $wrapped := resources.Get "js/wrapped.js"}}
     <script type="module" src="{{ $wrapped.Permalink }}"></script>
 </div>

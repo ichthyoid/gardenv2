@@ -113,7 +113,7 @@ button.addEventListener("click", function(){
     summary.push("Top Fandoms: " + formatList(rankCol(data, 'fandom', 5)));
     document.getElementById('output-text').innerText = summary.join('\n');
     
-    var c = document.getElementById("canvas-1");
+    var c = document.getElementById("page-1");
     var ctx = c.getContext("2d");
     var img = document.getElementById("img-1");
     ctx.drawImage(img, 0,0, 512, 512);

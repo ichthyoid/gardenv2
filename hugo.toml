@@ -1,5 +1,5 @@
 baseURL = 'https://trongled.com/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Trongled'
 enableRobotsTXT = true
 

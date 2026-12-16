@@ -96,6 +96,35 @@ button.addEventListener("click", function(){
         return out.join(', ');
     };
 
+    // draw functions
+    function fontSize(ctx, size){
+        let fontData = ctx.font.split(' ');
+        ctx.font = String(size) + 'px ' + fontData[1];
+    };
+
+    function centeredImage(ctx, x, y, width, height){
+        ctx.drawImage(img, x, y, width, height)
+    };
+
+    function textBox(ctx, x, y, width, height, text, fill=false){
+        // store current fill color
+        let prevFill = ctx.fillStyle;
+        // box to preview area text may take up
+        if (fill) {
+            ctx.fillStyle = "gray";
+            ctx.fillRect(x - width/2, y - height/2, width, height);
+        }
+        ctx.fillStyle = prevFill;
+        // draw text
+        fontSize(ctx, height);
+        let textSize = ctx.measureText(text);
+        console.log('f');
+        console.log(textSize);
+        fontSize(ctx, Math.min(height, height * (width / textSize.width)));
+        textSize = ctx.measureText(text);
+        ctx.fillText(text, x - textSize.width/2, y + textSize.actualBoundingBoxAscent/2);
+    };
+
     //
     if (year != ''){
         data = filterCol(data, 'visit_year', year);
@@ -114,9 +143,24 @@ button.addEventListener("click", function(){
     document.getElementById('output-text').innerText = summary.join('\n');
     
     var c = document.getElementById("page-1");
+    c.style.display = 'inline';
     var ctx = c.getContext("2d");
+    
+    //background
+    ctx.fillStyle = "black";
+    ctx.fillRect(0, 0, 1080, 1920);
+
     var img = document.getElementById("img-1");
-    ctx.drawImage(img, 0,0, 512, 512);
-    ctx.fillText(summary[0], 10, 10);
-    ctx.fillText(summary[1], 10, 20);
+    centeredImage(ctx, img, 512, 800, 512, 512);
+
+    ctx.fillStyle = "white";
+    ctx.font = "10px cmu_serifroman";
+    //ctx.textAlign = "center";
+    //ctx.textBaseline = "middle";
+    console.log('hi');
+
+    //ctx.fillText(summary[0], 10, 60);
+    textBox(ctx, 512, 60, 600, 50, summary[0], true);
+    textBox(ctx, 512, 120, 100, 50, summary[1], true);
+    //ctx.fillText(summary[1], 10, 120);
 });

@@ -2,7 +2,7 @@ javascript:(function($){
     const columnSep = '\t';
     const itemSep = ',';
     const lineSep = '\n';
-    const autoNext = true;
+    const autoNext = false;
     const mflText = 'Marked for Later';
     const visitPrefix = 'Last visited: ';
     function textArray(jq_object){
@@ -18,11 +18,12 @@ javascript:(function($){
             return '0';
         } else {
             return val;
-        }
+        };
     };
-    let works = $('.work[role="article"]');
+    let works = $('.work[role="article"]:Not(.deleted)');
     all_stats = '';
     works.each(function(i){
+
         let id = this.id.replace('work_', '');
         let head = $(this).find('.header > .heading:not(.fandoms) a');
         let title = $(head[0]).text();

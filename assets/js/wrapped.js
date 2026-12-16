@@ -43,7 +43,6 @@ button.addEventListener("click", function(){
             data.push(work_data.split('\t'));
         }
     });
-    console.log(data);
 
     // data functions
     function filterCol(data, colName, filter){
@@ -80,7 +79,6 @@ button.addEventListener("click", function(){
             };
         });
         let dataSorted = [...dataMap.entries()].sort((a,b) => b[1] - a[1]);
-        console.log(dataSorted);
         if (slice > 0){
             return dataSorted.slice(0, slice);
         } else {
@@ -102,8 +100,8 @@ button.addEventListener("click", function(){
         ctx.font = String(size) + 'px ' + fontData[1];
     };
 
-    function centeredImage(ctx, x, y, width, height){
-        ctx.drawImage(img, x, y, width, height)
+    function centeredImage(ctx, img, x, y, width, height){
+        ctx.drawImage(img, x-width/2, y-height/2, width, height)
     };
 
     function textBox(ctx, x, y, width, height, text, fill=false){
@@ -118,30 +116,29 @@ button.addEventListener("click", function(){
         // draw text
         fontSize(ctx, height);
         let textSize = ctx.measureText(text);
-        console.log('f');
-        console.log(textSize);
         fontSize(ctx, Math.min(height, height * (width / textSize.width)));
         textSize = ctx.measureText(text);
         ctx.fillText(text, x - textSize.width/2, y + textSize.actualBoundingBoxAscent/2);
     };
 
-    //
+    // filter data
     if (year != ''){
         data = filterCol(data, 'visit_year', year);
     };
     data = filterCol(data, 'marked_for_later', '');
     console.log(data);
+
+    // generate summary stats
     let summary = [];
     summary.push("Words: " + sumCol(data, 'words'));
     summary.push("Works: " + data[0].length);
-    let relationships = rankCol(data, 'relationships', 5);
-    //console.log(formatList(relationships));
-    summary.push("Top Relationships: " + formatList(relationships));
-    summary.push("Top Characters: " + formatList(rankCol(data, 'characters', 5)));
-    summary.push("Top Tags: " + formatList(rankCol(data, 'freeform', 5)));
-    summary.push("Top Fandoms: " + formatList(rankCol(data, 'fandom', 5)));
+    summary.push("Top Relationship:" + formatList(rankCol(data, 'relationships', 1)));
+    summary.push("Top Character: " + formatList(rankCol(data, 'characters', 1)));
+    summary.push("Top Tag: " + formatList(rankCol(data, 'freeform', 1)));
+    summary.push("Top Fandom: " + formatList(rankCol(data, 'fandom', 1)));
     document.getElementById('output-text').innerText = summary.join('\n');
     
+    //page 1
     var c = document.getElementById("page-1");
     c.style.display = 'inline';
     var ctx = c.getContext("2d");
@@ -151,16 +148,19 @@ button.addEventListener("click", function(){
     ctx.fillRect(0, 0, 1080, 1920);
 
     var img = document.getElementById("img-1");
-    centeredImage(ctx, img, 512, 800, 512, 512);
+    centeredImage(ctx, img, 540, 800, 512, 512);
 
     ctx.fillStyle = "white";
     ctx.font = "10px cmu_serifroman";
     //ctx.textAlign = "center";
     //ctx.textBaseline = "middle";
-    console.log('hi');
 
     //ctx.fillText(summary[0], 10, 60);
-    textBox(ctx, 512, 60, 600, 50, summary[0], true);
-    textBox(ctx, 512, 120, 100, 50, summary[1], true);
+    textBox(ctx, 540, 60, 600, 50, summary[0], true);
+    textBox(ctx, 540, 120, 600, 50, summary[1], true);
+    textBox(ctx, 540, 180, 600, 50, summary[2], true);
+    textBox(ctx, 540, 240, 600, 50, summary[3], true);
+    textBox(ctx, 540, 300, 600, 50, summary[4], true);
+    textBox(ctx, 540, 360, 600, 50, summary[5], true);
     //ctx.fillText(summary[1], 10, 120);
 });

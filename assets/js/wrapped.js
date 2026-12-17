@@ -1,43 +1,9 @@
-//import { readImg, writeCanvas } from 'https://cdn.jsdelivr.net/npm/image-js@1.7.1/+esm';
-//import { } from 'https://cdn.jsdelivr.net/npm/danfojs@1.2.0/+esm';
 const button = document.getElementById("confirm");
 button.addEventListener("click", function(){
-    const colNames = [
-        'id',
-        'title',
-        'author',
-        'fandom',
-        'posted_day',
-        'posted_month',
-        'posted_year',
-        'rating',
-        'warnings',
-        'categories',
-        'status',
-        'relationships',
-        'characters',
-        'freeform',
-        'summary',
-        'series_num',
-        'series_name',
-        'language',
-        'words',
-        'current_chapters',
-        'total_chapters',
-        'comments',
-        'kudos',
-        'bookmarks',
-        'hits',
-        'marked_for_later',
-        'visit_day',
-        'visit_month',
-        'visit_year',
-        'updates',
-        'visits'
-    ];
     let year = document.getElementById('target-year').value;
     let data_text = document.getElementById('ao3-data').value.split('\n');
     let data = [];
+    let colNames = data_text.shift().split('\t');
     data_text.forEach(work_data => {
         if (work_data != ''){
             data.push(work_data.split('\t'));
@@ -126,12 +92,11 @@ button.addEventListener("click", function(){
         data = filterCol(data, 'visit_year', year);
     };
     data = filterCol(data, 'marked_for_later', '');
-    console.log(data);
 
     // generate summary stats
     let summary = [];
     summary.push("Words: " + sumCol(data, 'words'));
-    summary.push("Works: " + data[0].length);
+    summary.push("Works: " + data.length);
     summary.push("Top Relationship:" + formatList(rankCol(data, 'relationships', 1)));
     summary.push("Top Character: " + formatList(rankCol(data, 'characters', 1)));
     summary.push("Top Tag: " + formatList(rankCol(data, 'freeform', 1)));

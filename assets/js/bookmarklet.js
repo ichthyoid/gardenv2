@@ -2,9 +2,66 @@ javascript:(function($){
     const columnSep = '\t';
     const itemSep = ',';
     const lineSep = '\n';
-    const autoNext = false;
+    const autoNext = true;
     const mflText = 'Marked for Later';
     const visitPrefix = 'Last visited: ';
+    const colNames = [
+        'id',
+        'title',
+        'author',
+        'fandom',
+        'posted_day',
+        'posted_month',
+        'posted_year',
+        'rating',
+        'warnings',
+        'categories',
+        'status',
+        'relationships',
+        'characters',
+        'freeform',
+        'summary',
+        'series_num',
+        'series_name',
+        'language',
+        'words',
+        'current_chapters',
+        'total_chapters',
+        'comments',
+        'kudos',
+        'bookmarks',
+        'hits',
+        'marked_for_later',
+        'visit_day',
+        'visit_month',
+        'visit_year',
+        'updates',
+        'visits'
+    ];
+    const colString = colNames.join('\t') + '\n';
+
+    /* https://developer.mozilla.org/en-US/docs/Web/API/Window/btoa */
+    function decodeB64(base64) {
+        const binString = atob(base64);
+        return new TextDecoder().decode(Uint8Array.from(binString, (m) => m.codePointAt(0)));
+    }
+
+    function encodeB64(text) {
+        const bytes = new TextEncoder().encode(text);
+        const binString = Array.from(bytes, (byte) =>
+            String.fromCodePoint(byte),
+        ).join("");
+        return btoa(binString);
+    }
+
+    const cookieB64 = sessionStorage.getItem('ao3WrappedData');
+    let cookieData;
+    if (cookieB64 != null){
+        cookieData = decodeB64(cookieB64);
+    } else {
+        cookieData = colString;
+    };
+
     function textArray(jq_object){
         let out = [];
         jq_object.each(function(){
@@ -18,12 +75,11 @@ javascript:(function($){
             return '0';
         } else {
             return val;
-        };
+        }
     };
-    let works = $('.work[role="article"]:Not(.deleted)');
+    let works = $('.work[role="article"]');
     all_stats = '';
     works.each(function(i){
-
         let id = this.id.replace('work_', '');
         let head = $(this).find('.header > .heading:not(.fandoms) a');
         let title = $(head[0]).text();
@@ -75,12 +131,20 @@ javascript:(function($){
         let visit_count = visit_data[2].replace('once', 1).replaceAll(/[^\d]/g, '');
         let work_stats = [id, title, author, fandoms, posted_day, posted_month, posted_year, rating, warnings, category, wip, relationships, characters, freeforms, summary, series_num, series_name, lang, words, chapters_curr, chapters_total, comments, kudos, bookmarks, hits, mfl, visit_day, visit_month, visit_year, version, visit_count];
         work_stats = work_stats.map((a) => a.replaceAll(columnSep, ' ').replaceAll(lineSep, ' '));
-        console.log(work_stats);
         all_stats += work_stats.join(columnSep) + lineSep;
     });
-    navigator.clipboard.writeText(all_stats);
+    
+    navigator.clipboard.writeText(cookieData + all_stats);
+    
+    sessionStorage.setItem('ao3WrappedData', encodeB64(cookieData + all_stats));
+    
     if (autoNext){
         nextButton = $('.pagination:first .next a')[0];
-        nextButton.click();
+        if (nextButton != undefined){
+            nextButton.click();
+        } else {
+            alert('done!');
+        };
+        
     }
 })(jQuery);

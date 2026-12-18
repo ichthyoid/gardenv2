@@ -1,4 +1,12 @@
 javascript:(function($){
+    const lock = sessionStorage.getItem('wrappedLock');
+    console.log(lock);
+    if (lock == window.location.href){
+        return;
+    } else {
+        sessionStorage.setItem('wrappedLock', window.location.href)
+    }
+
     const columnSep = '\t';
     const itemSep = ',';
     const lineSep = '\n';
@@ -54,7 +62,7 @@ javascript:(function($){
         return btoa(binString);
     }
 
-    const cookieB64 = sessionStorage.getItem('ao3WrappedData');
+    const cookieB64 = sessionStorage.getItem('wrappedData');
     let cookieData;
     if (cookieB64 != null){
         cookieData = decodeB64(cookieB64);
@@ -136,7 +144,7 @@ javascript:(function($){
     
     navigator.clipboard.writeText(cookieData + all_stats);
     
-    sessionStorage.setItem('ao3WrappedData', encodeB64(cookieData + all_stats));
+    sessionStorage.setItem('wrappedData', encodeB64(cookieData + all_stats));
     
     if (autoNext){
         nextButton = $('.pagination:first .next a')[0];

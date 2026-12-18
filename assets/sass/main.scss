@@ -13,6 +13,13 @@ $margin-outer: 10px;
   font-style: normal;
 }
 
+@font-face {
+  font-family: 'league_spartan_bold';
+  src: url('/fonts/league_spartan/LeagueSpartan-Bold.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
   width: 800px;
   margin: 0 auto;

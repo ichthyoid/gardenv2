@@ -163,7 +163,7 @@ button.addEventListener('click', function(){
         page.fillRect(0, 0, 1080, 1920);
 
         page.fillStyle = 'white';
-        page.font = '10px cmu_serifroman';
+        page.font = '10px league_spartan_bold';
         return page;
     };
 
@@ -181,47 +181,50 @@ button.addEventListener('click', function(){
         return img;
     };
 
-    Promise.all(imagePreloads.map(loadImage)).then(images => {
-        const showBounds = false;
 
-        //page 1
-        const page1 = createPage('page-1');
-        page1.fillStyle = 'black';
-        page1.drawImage(images[0], 0, 0, 1080, 1920);
+    document.fonts.load("12px league_spartan_bold").then(font => {
+        Promise.all(imagePreloads.map(loadImage)).then(images => {
+            const showBounds = false;
 
-        textBox(page1, 540, 300, 180, 80, year, showBounds);
-        textBox(page1, 540, 560, 800, 200, summary.get('works'), showBounds);
-        textBox(page1, 540, 950, 800, 150, summary.get('words'), showBounds);
-        textBox(page1, 540, 1080, 300, 100, 'words', showBounds);
-        textBox(page1, 540, 1240, 600, 200, "that's a number of words.", showBounds);
-        
-        textBox(page1, 540, 1500, 600, 120, summary.get('words_title')[0][0], showBounds);
-        textBox(page1, 540, 1610, 500, 80, "by " + summary.get('words_author')[0][0], showBounds);
-        textBox(page1, 540, 1680, 400, 50, "with " + summary.get('words_title')[0][1] + " words", showBounds);
-        textBox(page1, 540, 1760, 500, 100, "that's also a number of words", showBounds);
+            //page 1
+            const page1 = createPage('page-1');
+            page1.fillStyle = 'black';
+            page1.drawImage(images[0], 0, 0, 1080, 1920);
 
-        //page 2
-        const page2 = createPage('page-2');
-        page2.fillStyle = 'white';
-        page2.drawImage(images[1], 0, 0, 1080, 1920);
+            textBox(page1, 540, 300, 180, 80, year, showBounds);
+            textBox(page1, 540, 560, 800, 200, summary.get('works'), showBounds);
+            textBox(page1, 540, 950, 800, 150, summary.get('words'), showBounds);
+            textBox(page1, 540, 1080, 300, 100, 'words', showBounds);
+            textBox(page1, 540, 1240, 600, 200, "that's a number of words.", showBounds);
+            
+            textBox(page1, 540, 1500, 600, 120, summary.get('words_title')[0][0], showBounds);
+            textBox(page1, 540, 1610, 500, 80, "by " + summary.get('words_author')[0][0], showBounds);
+            textBox(page1, 540, 1680, 400, 50, "with " + summary.get('words_title')[0][1] + " words", showBounds);
+            textBox(page1, 540, 1760, 500, 100, "that's also a number of words", showBounds);
 
-        textBox(page2, 540, 730, 750, 150, summary.get('fandoms')[0][0], showBounds);
-        page2.fillStyle = 'black';
-        textBox(page2, 540, 980, 700, 100, summary.get('fandoms')[1][0], showBounds);
+            //page 2
+            const page2 = createPage('page-2');
+            page2.fillStyle = 'white';
+            page2.drawImage(images[1], 0, 0, 1080, 1920);
 
-        textBox(page2, 540, 1060, 100, 50, 'and', showBounds);
+            textBox(page2, 540, 730, 750, 150, summary.get('fandoms')[0][0], showBounds);
+            page2.fillStyle = 'black';
+            textBox(page2, 540, 980, 700, 100, summary.get('fandoms')[1][0], showBounds);
 
-        textBox(page2, 540, 1130, 500, 80, summary.get('fandoms')[2][0], showBounds);
+            textBox(page2, 540, 1060, 100, 50, 'and', showBounds);
 
-        textBox(page2, 540, 1400, 700, 120, summary.get('characters')[0][0], showBounds);
-        textBox(page2, 540, 1520, 500, 80, "who appears in " + summary.get('characters')[0][1] + " works", showBounds);
+            textBox(page2, 540, 1130, 500, 80, summary.get('fandoms')[2][0], showBounds);
 
-        //page 3
-        const page3 = createPage('page-3');
-        page3.drawImage(images[2], 0, 0, 1080, 1920);
+            textBox(page2, 540, 1400, 700, 120, summary.get('characters')[0][0], showBounds);
+            textBox(page2, 540, 1520, 500, 80, "who appears in " + summary.get('characters')[0][1] + " works", showBounds);
 
-        //page 4
-        const page4 = createPage('page-4');
-        page4.drawImage(images[3], 0, 0, 1080, 1920);
+            //page 3
+            const page3 = createPage('page-3');
+            page3.drawImage(images[2], 0, 0, 1080, 1920);
+
+            //page 4
+            const page4 = createPage('page-4');
+            page4.drawImage(images[3], 0, 0, 1080, 1920);
+        });
     });
 });

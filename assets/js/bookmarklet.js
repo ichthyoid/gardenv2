@@ -1,6 +1,5 @@
 javascript:(function($){
     const lock = sessionStorage.getItem('wrappedLock');
-    console.log(lock);
     if (lock == window.location.href){
         return;
     } else {

@@ -94,7 +94,7 @@ button.addEventListener("click", function(){
     data = filterCol(data, 'marked_for_later', '');
 
     // generate summary stats
-    let summary = [];
+    const summary = [];
     summary.push("Words: " + sumCol(data, 'words'));
     summary.push("Works: " + data.length);
     summary.push("Top Relationship:" + formatList(rankCol(data, 'relationships', 1)));
@@ -103,29 +103,48 @@ button.addEventListener("click", function(){
     summary.push("Top Fandom: " + formatList(rankCol(data, 'fandom', 1)));
     document.getElementById('output-text').innerText = summary.join('\n');
     
-    //page 1
-    var c = document.getElementById("page-1");
-    c.style.display = 'inline';
-    var ctx = c.getContext("2d");
-    
-    //background
-    ctx.fillStyle = "black";
-    ctx.fillRect(0, 0, 1080, 1920);
+    const imagePreloads = [
+        "https://raw.githubusercontent.com/soupbanana/AO3_wrapped/refs/heads/main/3.png",
+        "/images/bug.png"
+    ];
 
-    var img = document.getElementById("img-1");
-    centeredImage(ctx, img, 540, 800, 512, 512);
+    const loadImage = async src => {
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+        return img;
+    };
 
-    ctx.fillStyle = "white";
-    ctx.font = "10px cmu_serifroman";
-    //ctx.textAlign = "center";
-    //ctx.textBaseline = "middle";
+    Promise.all(imagePreloads.map(loadImage)).then(images => {
+        //page 1
+        const p1Element = document.getElementById('page-1');
+        p1Element.style.display = 'inline';
+        const page1 = p1Element.getContext('2d');
+        
+        //background
+        page1.fillStyle = "black";
+        page1.fillRect(0, 0, 1080, 1920);
 
-    //ctx.fillText(summary[0], 10, 60);
-    textBox(ctx, 540, 60, 600, 50, summary[0], true);
-    textBox(ctx, 540, 120, 600, 50, summary[1], true);
-    textBox(ctx, 540, 180, 600, 50, summary[2], true);
-    textBox(ctx, 540, 240, 600, 50, summary[3], true);
-    textBox(ctx, 540, 300, 600, 50, summary[4], true);
-    textBox(ctx, 540, 360, 600, 50, summary[5], true);
-    //ctx.fillText(summary[1], 10, 120);
+        let page1Background = new Image();
+        page1.drawImage(images[0], 0, 0, 1080, 1920);
+
+        let img = new Image();
+        img.src = "/images/bug.png";
+
+        //var img = document.getElementById("img-1");
+        //centeredImage(page1, img, 540, 800, 512, 512);
+        centeredImage(page1, images[1], 540, 800, 512, 512);
+        
+        page1.fillStyle = "white";
+        page1.font = "10px cmu_serifroman";
+        //page1.textAlign = "center";
+        //page1.textBaseline = "middle";
+
+        textBox(page1, 540, 60, 600, 50, summary[0], true);
+        textBox(page1, 540, 120, 600, 50, summary[1], true);
+        textBox(page1, 540, 180, 600, 50, summary[2], true);
+        textBox(page1, 540, 240, 600, 50, summary[3], true);
+        textBox(page1, 540, 300, 600, 50, summary[4], true);
+        textBox(page1, 540, 360, 600, 50, summary[5], true);
+    });
 });

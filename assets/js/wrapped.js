@@ -1,5 +1,5 @@
-const button = document.getElementById("confirm");
-button.addEventListener("click", function(){
+const button = document.getElementById('confirm');
+button.addEventListener('click', function(){
     let year = document.getElementById('target-year').value;
     let data_text = document.getElementById('ao3-data').value.split('\n');
     let data = [];
@@ -31,12 +31,12 @@ button.addEventListener("click", function(){
         return total;
     };
 
-    function rankCol(data, colName, slice=0){
+    function rankCol(data, colName){
         let colNum = colNames.indexOf(colName);
         let dataMap = new Map();
-        data.forEach(function(column){
-            let colVals = column[colNum].split(',');
-            for (const e of colVals){
+        data.forEach(function(work){
+            let workData = work[colNum].split(',');
+            for (const e of workData){
                 if (e != '' && dataMap.has(e)){
                     dataMap.set(e, dataMap.get(e) + 1);
                 } else {
@@ -45,11 +45,20 @@ button.addEventListener("click", function(){
             };
         });
         let dataSorted = [...dataMap.entries()].sort((a,b) => b[1] - a[1]);
-        if (slice > 0){
-            return dataSorted.slice(0, slice);
-        } else {
-            return dataSorted;
-        };
+        return dataSorted;
+    };
+
+    function rankWorks(data, rankCol, labelCol){
+        const rankColNum = colNames.indexOf(rankCol);
+        const labelColNum = colNames.indexOf(labelCol);
+        const dataList = [];
+        data.forEach(function(work){
+            let workData = Number(work[rankColNum]);
+            let workLabel = work[labelColNum];
+            dataList.push([workLabel, workData]);
+        });
+        const dataSorted = dataList.sort((a,b) => b[1] - a[1]);
+        return dataSorted;
     };
 
     function formatList(list){
@@ -75,7 +84,7 @@ button.addEventListener("click", function(){
         let prevFill = ctx.fillStyle;
         // box to preview area text may take up
         if (fill) {
-            ctx.fillStyle = "gray";
+            ctx.fillStyle = 'gray';
             ctx.fillRect(x - width/2, y - height/2, width, height);
         }
         ctx.fillStyle = prevFill;
@@ -94,18 +103,38 @@ button.addEventListener("click", function(){
     data = filterCol(data, 'marked_for_later', '');
 
     // generate summary stats
-    const summary = [];
-    summary.push("Words: " + sumCol(data, 'words'));
-    summary.push("Works: " + data.length);
-    summary.push("Top Relationship:" + formatList(rankCol(data, 'relationships', 1)));
-    summary.push("Top Character: " + formatList(rankCol(data, 'characters', 1)));
-    summary.push("Top Tag: " + formatList(rankCol(data, 'freeform', 1)));
-    summary.push("Top Fandom: " + formatList(rankCol(data, 'fandom', 1)));
-    document.getElementById('output-text').innerText = summary.join('\n');
+    const summary = new Map();
+    summary.set('words', sumCol(data, 'words'));
+    summary.set('works', data.length);
+    summary.set('relationships', rankCol(data, 'relationships'));
+    summary.set('characters', rankCol(data, 'characters'));
+    summary.set('tags', rankCol(data, 'freeform'));
+    summary.set('fandoms', rankCol(data, 'fandom'));
+    summary.set('authors', rankCol(data, 'author'));
+    summary.set('words_title', rankWorks(data, 'words', 'title'));
+    summary.set('words_author', rankWorks(data, 'words', 'author'));
+    document.getElementById('output-text').innerText = summary.get('words') + ' words';
     
+    // image functions
+    function createPage(pageId){
+        const p = document.getElementById(pageId);
+        p.style.display = 'inline';
+        const page = p.getContext('2d');
+        
+        //background
+        page.fillStyle = 'black';
+        page.fillRect(0, 0, 1080, 1920);
+
+        page.fillStyle = 'white';
+        page.font = '10px cmu_serifroman';
+        return page;
+    };
+
     const imagePreloads = [
-        "https://raw.githubusercontent.com/soupbanana/AO3_wrapped/refs/heads/main/3.png",
-        "/images/bug.png"
+        'https://raw.githubusercontent.com/ichthyoid/AO3_wrapped/refs/heads/main/1.png',
+        'https://raw.githubusercontent.com/ichthyoid/AO3_wrapped/refs/heads/main/2.png',
+        'https://raw.githubusercontent.com/ichthyoid/AO3_wrapped/refs/heads/main/3.png',
+        'https://raw.githubusercontent.com/ichthyoid/AO3_wrapped/refs/heads/main/4.png',
     ];
 
     const loadImage = async src => {
@@ -116,35 +145,46 @@ button.addEventListener("click", function(){
     };
 
     Promise.all(imagePreloads.map(loadImage)).then(images => {
-        //page 1
-        const p1Element = document.getElementById('page-1');
-        p1Element.style.display = 'inline';
-        const page1 = p1Element.getContext('2d');
-        
-        //background
-        page1.fillStyle = "black";
-        page1.fillRect(0, 0, 1080, 1920);
+        const showBounds = false;
 
-        let page1Background = new Image();
+        //page 1
+        const page1 = createPage('page-1');
+        page1.fillStyle = 'black';
         page1.drawImage(images[0], 0, 0, 1080, 1920);
 
-        let img = new Image();
-        img.src = "/images/bug.png";
-
-        //var img = document.getElementById("img-1");
-        //centeredImage(page1, img, 540, 800, 512, 512);
-        centeredImage(page1, images[1], 540, 800, 512, 512);
+        textBox(page1, 540, 300, 180, 80, year, showBounds);
+        textBox(page1, 540, 560, 800, 200, summary.get('works'), showBounds);
+        textBox(page1, 540, 950, 800, 150, summary.get('words'), showBounds);
+        textBox(page1, 540, 1080, 300, 100, 'words', showBounds);
+        textBox(page1, 540, 1240, 600, 200, "that's a number of words.", showBounds);
         
-        page1.fillStyle = "white";
-        page1.font = "10px cmu_serifroman";
-        //page1.textAlign = "center";
-        //page1.textBaseline = "middle";
+        textBox(page1, 540, 1500, 600, 120, summary.get('words_title')[0][0], showBounds);
+        textBox(page1, 540, 1610, 500, 80, "by " + summary.get('words_author')[0][0], showBounds);
+        textBox(page1, 540, 1680, 400, 50, "with " + summary.get('words_title')[0][1] + " words", showBounds);
+        textBox(page1, 540, 1760, 500, 100, "that's also a number of words", showBounds);
 
-        textBox(page1, 540, 60, 600, 50, summary[0], true);
-        textBox(page1, 540, 120, 600, 50, summary[1], true);
-        textBox(page1, 540, 180, 600, 50, summary[2], true);
-        textBox(page1, 540, 240, 600, 50, summary[3], true);
-        textBox(page1, 540, 300, 600, 50, summary[4], true);
-        textBox(page1, 540, 360, 600, 50, summary[5], true);
+        //page 2
+        const page2 = createPage('page-2');
+        page2.fillStyle = 'white';
+        page2.drawImage(images[1], 0, 0, 1080, 1920);
+
+        textBox(page2, 540, 730, 750, 150, summary.get('fandoms')[0][0], showBounds);
+        page2.fillStyle = 'black';
+        textBox(page2, 540, 980, 700, 100, summary.get('fandoms')[1][0], showBounds);
+
+        textBox(page2, 540, 1060, 100, 50, 'and', showBounds);
+
+        textBox(page2, 540, 1130, 500, 80, summary.get('fandoms')[2][0], showBounds);
+
+        textBox(page2, 540, 1400, 700, 120, summary.get('characters')[0][0], showBounds);
+        textBox(page2, 540, 1520, 500, 80, "who appears in " + summary.get('characters')[0][1] + " works", showBounds);
+
+        //page 3
+        const page3 = createPage('page-3');
+        page3.drawImage(images[2], 0, 0, 1080, 1920);
+
+        //page 4
+        const page4 = createPage('page-4');
+        page4.drawImage(images[3], 0, 0, 1080, 1920);
     });
 });

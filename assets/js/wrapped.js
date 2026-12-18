@@ -1,14 +1,51 @@
 const button = document.getElementById('confirm');
 button.addEventListener('click', function(){
-    let year = document.getElementById('target-year').value;
-    let data_text = document.getElementById('ao3-data').value.split('\n');
+    const year = document.getElementById('target-year').value;
+    const data_text = document.getElementById('work-data').value.split('\n');
     let data = [];
-    let colNames = data_text.shift().split('\t');
+    const colNames = data_text.shift().split('\t');
     data_text.forEach(work_data => {
         if (work_data != ''){
             data.push(work_data.split('\t'));
         }
     });
+
+    // read aliases
+    const aliases_text = document.getElementById('aliases').value.split('\n');
+    const aliases = new Map();
+    aliases_text.forEach(alias_line => {
+        const alias_data = alias_line.split('\t');
+        // what column should the alias apply to
+        const alias_col = alias_data.shift();
+        // what should we replace aliases with
+        const alias_replacement = alias_data.shift();
+        for (const alias of alias_data){
+            if (!aliases.has(alias_col)){
+                let map = new Map();
+                aliases.set(alias_col, map);
+            };
+            aliases.get(alias_col).set(alias, alias_replacement);
+        };
+    });
+    
+    // replace alias names in data
+    for (const colName of aliases.keys()){
+        const colNum = colNames.indexOf(colName);
+        const aliasesForCol = aliases.get(colName);
+        data = data.map(work => {
+            let workData = work[colNum].split(',');
+            let workDataAliased = new Set();
+            for (let entry of workData) {
+                if (aliasesForCol.has(entry)){
+                    workDataAliased.add(aliasesForCol.get(entry));
+                } else {
+                    workDataAliased.add(entry);
+                };
+            };
+            work[colNum] = workDataAliased.keys().join(',');
+            return work;
+        });
+    };
 
     // data functions
     function filterCol(data, colName, filter){
@@ -113,7 +150,7 @@ button.addEventListener('click', function(){
     summary.set('authors', rankCol(data, 'author'));
     summary.set('words_title', rankWorks(data, 'words', 'title'));
     summary.set('words_author', rankWorks(data, 'words', 'author'));
-    document.getElementById('output-text').innerText = summary.get('words') + ' words';
+    document.getElementById('output-text').innerText = formatList(summary.get('fandoms'));
     
     // image functions
     function createPage(pageId){

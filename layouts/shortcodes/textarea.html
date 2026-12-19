@@ -1,0 +1,5 @@
+<!--
+	style: style
+    text: text
+-->
+<textarea wrap="off" rows="5" cols="120" style="max-width:99%;min-width:99%;">{{with .Get "text" }}{{ replace . "{newline}" "\n" }}{{end}}</textarea>

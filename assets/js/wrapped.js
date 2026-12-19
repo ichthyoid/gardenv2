@@ -174,7 +174,7 @@ button.addEventListener("click", function(){
     summary.set("ratings", rankCol(data, "rating"));
     summary.set("words_title", rankWorks(data, "words", "title"));
     summary.set("words_author", rankWorks(data, "words", "author"));
-    document.getElementById("output-text").innerText = formatList(summary.get("authors"));
+    //document.getElementById("output-text").innerText = formatList(summary.get("authors"));
     
     // image functions
     function createPage(pageId){

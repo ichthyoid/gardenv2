@@ -138,3 +138,47 @@ footer {
   text-align: center;
   clear: both;
 }
+
+.md-blockquote {
+  border-left-style: solid;
+  border-left-width: 4px;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 5px;
+}
+
+.md-important {
+  border-color: #A855F7;
+}
+
+.md-important span {
+  color: #A855F7;
+  font-weight: bold;
+}
+
+.md-note {
+  border-color: #3B82F6;
+}
+
+.md-note span {
+  color: #3B82F6;
+  font-weight: bold;
+}
+
+.md-warning {
+  border-color: #ea0808;
+  font-weight: bold;
+}
+
+.md-warning span {
+  color: #ea0808;
+  font-weight: bold;
+}
+
+textarea {
+  font-family: 'cmu_serifroman';
+}
+
+input {
+  font-family: 'cmu_serifroman';
+}

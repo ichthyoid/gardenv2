@@ -4,17 +4,21 @@
         <input id="target-year"\>
     </p>
     <p>
-        <label for="ao3-data">Data:</label>
-        <textarea id="ao3-data" wrap="off" rows="5" cols="120" style="max-width:99%;min-width:99%;"></textarea>
+        <label for="work-data">Data:</label>
+        <textarea id="work-data" wrap="off" rows="5" cols="120" style="max-width:99%;min-width:99%;"></textarea>
+    </p>
+    <p>
+        <label for="aliases">Aliases (optional):</label>
+        <textarea id="aliases" wrap="off" rows="5" cols="120" style="max-width:99%;min-width:99%;"></textarea>
     </p>
     <p>
         <button id="confirm" type="button">Calculate</button>
     </p>
-    {{- $img1 := resources.Get "images/bug.png"}}
-    <img id="img-1" style="display:none" src="{{ $img1.Permalink }}"/>
     <p id="output-text"></p>
     <canvas id="page-1" width="1080" height="1920" style="max-width:48%;display:none"></canvas>
     <canvas id="page-2" width="1080" height="1920" style="max-width:48%;display:none"></canvas>
+    <canvas id="page-3" width="1080" height="1920" style="max-width:48%;display:none"></canvas>
+    <canvas id="page-4" width="1080" height="1920" style="max-width:48%;display:none"></canvas>
     {{- $wrapped := resources.Get "js/wrapped.js"}}
     <script type="module" src="{{ $wrapped.Permalink }}"></script>
 </div>

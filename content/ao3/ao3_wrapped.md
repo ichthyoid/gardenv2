@@ -9,7 +9,9 @@ tags:
  - ao3
 ---
 # AO3 Wrapped
-**In active development**
+**In active development** - Check back soon for usage notes
 
 Paste
 {{< bookmarklet text="js source">}} in a bookmark.
+
+{{< wrapped >}}

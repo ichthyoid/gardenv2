@@ -151,13 +151,9 @@ button.addEventListener("click", function(){
 
     //format number
     function formatNumber(num){
-        num = Number(num);
-        const numList = [];
-        while (num > 0){
-            numList.unshift(num % 1000);
-            num = Math.floor(num/1000);
-        };
-        return numList.join(",");
+        return new Intl.NumberFormat("en-US").format(
+            Number(num),
+        );
     };
 
     // filter data

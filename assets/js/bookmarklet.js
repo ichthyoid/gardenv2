@@ -1,10 +1,23 @@
 javascript:(function($){
+    /* https://developer.mozilla.org/en-US/docs/Web/API/Window/btoa */
+    function decodeB64(base64) {
+        const binString = atob(base64);
+        return new TextDecoder().decode(Uint8Array.from(binString, (m) => m.codePointAt(0)));
+    };
+
+    const cookieB64 = sessionStorage.getItem('wrappedData');
+
     const lock = sessionStorage.getItem('wrappedLock');
     if (lock == window.location.href){
+        let cookieData;
+        if (cookieB64 != null){
+            cookieData = decodeB64(cookieB64);
+            navigator.clipboard.writeText(cookieData);
+        };
         return;
     } else {
         sessionStorage.setItem('wrappedLock', window.location.href)
-    }
+    };
 
     const columnSep = '\t';
     const itemSep = ',';
@@ -47,22 +60,14 @@ javascript:(function($){
     ];
     const colString = colNames.join('\t') + '\n';
 
-    /* https://developer.mozilla.org/en-US/docs/Web/API/Window/btoa */
-    function decodeB64(base64) {
-        const binString = atob(base64);
-        return new TextDecoder().decode(Uint8Array.from(binString, (m) => m.codePointAt(0)));
-    }
-
     function encodeB64(text) {
         const bytes = new TextEncoder().encode(text);
         const binString = Array.from(bytes, (byte) =>
             String.fromCodePoint(byte),
         ).join("");
         return btoa(binString);
-    }
+    };
 
-    const cookieB64 = sessionStorage.getItem('wrappedData');
-    let cookieData;
     if (cookieB64 != null){
         cookieData = decodeB64(cookieB64);
     } else {
@@ -82,7 +87,7 @@ javascript:(function($){
             return '0';
         } else {
             return val;
-        }
+        };
     };
     let works = $('.work[role="article"]');
     all_stats = '';
@@ -90,10 +95,15 @@ javascript:(function($){
         let id = this.id.replace('work_', '');
         let head = $(this).find('.header > .heading:not(.fandoms) a');
         let title = $(head[0]).text();
+        let authors = Array.from($(this).find('.header > .heading:not(.fandoms) a[rel="author"]'));
+        let authorNames = [];
+        for (const author of authors){
+            authorNames.push($(author).text());
+        };
         let author = 'Anonymous';
-        if (head.length > 1){
-            author = $(head[1]).text();
-        }
+        if (authorNames != []){
+            author = authorNames.join(itemSep);
+        };
 
         let fandoms = textArray($(this).find('.header > .fandoms a'));
         let posted = $(this).find('.datetime').text().split(' ');
@@ -129,7 +139,7 @@ javascript:(function($){
         let mfl = '';
         if (visit_text.search(mflText) != -1){
             mfl = "Marked for Later.";
-        }
+        };
         let last_visit = visit_data[0].replace(visitPrefix, '').split(' ');
         let visit_day = last_visit[0];
         let visit_month = last_visit[1];
@@ -153,5 +163,5 @@ javascript:(function($){
             alert('done!');
         };
         
-    }
+    };
 })(jQuery);

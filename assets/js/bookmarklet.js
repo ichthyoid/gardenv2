@@ -1,4 +1,5 @@
 javascript:(function($){
+    /* version 1 */
     /* https://developer.mozilla.org/en-US/docs/Web/API/Window/btoa */
     function decodeB64(base64) {
         const binString = atob(base64);

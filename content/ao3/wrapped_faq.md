@@ -8,3 +8,23 @@ tags:
  - ao3
 ---
 # FAQ
+
+## Where did this idea come from?
+
+This project is a rewrite of [soupbanana's](https://github.com/soupbanana/AO3_wrapped) [AO3 wrapped](https://colab.research.google.com/drive/1kziFkOTSIKvor8QJCzcugXPWNGR9TL5J).
+
+## What is a bookmarklet? Why use one?
+
+[Bookmarklets](https://en.wikipedia.org/wiki/Bookmarklet) run a series of javascript commands stored in a bookmark's url.
+The main advantages are: you can easily inspect every line of code that your browser will run, you don't have to input your username/password, and your activity doesn't look like a bot scraper.
+
+## Where does the bookmarklet store data?
+
+Work data from previous pages is kept in [session storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage) encoded as base64 to ensure special characters are preserved.
+Session storage is reserved by your browser for a specific tab, so no data leaves your device and all data is lost when you close that tab.
+
+## Does this site collect any data?
+
+This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages. There is no server to send data to (cloudflare collects some analytics which I don't care about).
+The only script that runs is [image creator](/js/wrapped.js).
+You can also run everything [locally](https://trongled.com/ao3/wrapped_usage/#running-locally).

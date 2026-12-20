@@ -9,32 +9,35 @@ tags:
 ---
 # Basic usage
 ## Bookmarklet
-1. Copy the full bookmarklet {{< bookmarklet text="javascript code">}} into the URL of a new bookmark.
+1. Copy the full bookmarklet [javascript code](/js/bookmarklet.js) into the URL of a new bookmark.
 2. Go to https://archiveofourown.org/users/(your-username)/readings.
 3. Click the bookmark you've created to read the contents of that page of your history and take you to the next page.
 4. Continue clicking the bookmark until you've gone past the last page of history you want to record.
-5. Paste the contents of your clipboard into the [ao3 wrapped](ao3_wrapped) or a text file.
+5. Paste the contents of your clipboard into [ao3 wrapped](ao3_wrapped) or a text file.
 
 You can click the bookmark on a page you've already read or read a new page to paste the data into your clipboard again.
 
 {{< md-blockquote type="warning" >}}
-Closing the tab or your browser will lose all stored data immediately! Save your data and aliases to text files!
+Closing the tab or your browser will lose all data immediately! Save your data to a text file!
 {{< /md-blockquote >}}
 
-## Graphics creator
-1. Type in a year to filter by year (optional).
-2. Paste in your data from the bookmarklet.
-3. Paste in your aliases (optional).
-4. Click calculate.
+## Image creator
+1. Go to [ao3 wrapped](ao3_wrapped).
+2. Type in a year to filter by year (optional).
+3. Paste in your data from the bookmarklet.
+4. Paste in your aliases (optional).
+5. Click calculate.
 
 {{< md-blockquote type="warning" >}}
-Closing the tab or your browser will lose all stored data immediately! Right click to download your images!
+This website does not save your data! Closing the tab or your browser will lose all the data you've input and all images! Right click -> Save Image As to download your images!
 {{< /md-blockquote >}}
 
 # Advanced topics
 ## Data format
 The data copied to your clipboard is in tab-separated-value (.tsv) format. Columns are separated by tabs and rows are separated by newline characters. Fields with multiple values (e.g. tags) are separated by commas.
+
 The first row contains a header, by default the columns are: id, title, author, fandom, posted_day, posted_month, posted_year, rating, warnings, categories, status, relationships, characters, freeform, summary, series_num, series_name, language, words, current_chapters, total_chapters, comments, kudos, bookmarks, hits, marked_for_later, visit_day, visit_month, visit_year, updates, visits.
+
 If you already have data from a different source, you can rename the necessary columns (order does not matter).
 The columns required to create the graphics are:
 - author: work authors (split by comma)
@@ -60,4 +63,10 @@ will group multiple variations of the Life is Strange fandom tag and shorten Max
 
 ## Running Locally
 
+1. Install [nodejs and npm](https://nodejs.org/en/download).
+2. Clone files from the [github repository](https://github.com/ichthyoid/AO3_wrapped). If you do not have git installed you can also download the files by clicking Code -> Download ZIP
+3. Run `npx http-server -p 1313`
+
 ## Additional Statistics with jupyter notebook
+
+(coming soon)

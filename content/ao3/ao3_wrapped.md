@@ -9,9 +9,10 @@ tags:
  - ao3
 ---
 # AO3 Wrapped
-**In active development** - Check back soon for usage notes
+**In active development**
 
-Paste
-{{< bookmarklet text="js source">}} in a bookmark.
+See [usage notes](wrapped_usage) and [faq](wrapped_faq).
+
+Use [bookmarklet code](/js/bookmarklet.js) for data collection. Clicking calculate will run [this](/js/wrapped.js) javascript.
 
 {{< wrapped >}}

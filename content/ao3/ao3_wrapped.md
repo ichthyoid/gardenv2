@@ -11,7 +11,7 @@ tags:
 # AO3 Wrapped
 **In active development**
 
-See [usage notes](wrapped_usage) and [faq](wrapped_faq).
+See [usage notes](/ao3/wrapped_usage) and [faq](/ao3/wrapped_faq).
 
 Use [bookmarklet code](/js/bookmarklet.js) for data collection. Clicking calculate will run [this](/js/wrapped.js) javascript.
 

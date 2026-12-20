@@ -26,5 +26,5 @@ Session storage is reserved by your browser for a specific tab, so no data leave
 ## Does this site collect any data?
 
 This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages. There is no server to send data to (cloudflare collects some analytics which I don't care about).
-The only script that runs is [image creator](/js/wrapped.js).
-You can also run everything [locally](https://trongled.com/ao3/wrapped_usage/#running-locally).
+The only script that runs is the [image creator](/js/wrapped.js).
+You can also run everything [locally](/ao3/wrapped_usage/#running-locally).

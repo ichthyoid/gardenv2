@@ -116,7 +116,54 @@ button.addEventListener("click", function(){
         ctx.drawImage(img, x-width/2, y-height/2, width, height)
     };
 
-    function textBox(ctx, x, y, width, height, text, fill=false){
+    // score linebreaks by how much space they leave
+    function getBadness(widths, aspectRatio){
+        //console.log(widths);
+        let badness = 0;
+        let idealLength = widths.length;
+        for (const line of widths){
+            let lineLength = 0;
+            for (const width of line){
+                lineLength += width;
+            };
+            badness += Math.pow(idealLength - (lineLength / aspectRatio), 2);
+        };
+        return badness;
+    };
+
+    // recursively check all possible line breaks
+    //lines are collections of word lengths corresponding to words on a single line
+    // [[word1 length, word2 length],[word3 length]]
+    function testLines(lines, words, aspectRatio){
+        //base case: all words have been assigned to lines
+        if (words.length == 0){
+            return [lines, getBadness(lines, aspectRatio)];
+        };
+        let minLines = [];
+        let minBadness = Infinity;
+        // test line breaks where the next line has one word, then two words, etc.
+        for (let i=1; i<=words.length; i++){
+            //move one word onto lines
+            let [newLines, newBadness] = testLines(lines.concat([words.slice(0,i)]), words.slice(i), aspectRatio);
+            if (newBadness < minBadness){
+                minLines = newLines;
+                minBadness = newBadness;
+            };
+        };
+        return [minLines, minBadness];
+    };
+
+    //characters to split lines at and their penalties
+    /*const splitChars = new Map();
+    splitChars.set(" ", 1.1)
+    splitChars.set("/", 1);
+    splitChars.set("-", 1);
+    splitChars.set(":", 1);
+    splitChars.set(")", 1);
+    splitChars.set("(", 1);*/
+    const splitCharsRegex = / |\/|-|:|[^ ]\([^)]|\)/;
+
+    function textBox(ctx, x, y, width, height, text, fill, breakLines = true){
         // store current fill color
         let prevFill = ctx.fillStyle;
         // box to preview area text may take up
@@ -126,6 +173,59 @@ button.addEventListener("click", function(){
         }
         ctx.fillStyle = prevFill;
         ctx.textBaseline = "middle";
+        if (breakLines){
+            fontSize(ctx, 1);
+            
+            // split text into words
+            //let boxes = String(text).split(/ |\//g);
+            //let boxes = String(text).split(" ");
+            let boxes = [];
+            let spacers = [];
+            let nextSplit = text.search(splitCharsRegex);
+            while (nextSplit != -1) {
+                if (text.charAt(nextSplit) == " "){
+                    boxes.push(text.slice(0, nextSplit));
+                } else {
+                    boxes.push(text.slice(0, nextSplit+1));
+                };
+                spacers.push(text.slice(nextSplit,nextSplit+1));
+                text = text.slice(nextSplit+1);
+                nextSplit = text.search(splitCharsRegex);
+            };
+            
+            if (text != ""){
+                boxes.push(text);
+                spacers.push("");
+            };
+            
+            // get length of each word
+            let widths = [];
+            for (const box of boxes){
+                widths.push(ctx.measureText(box).width);
+            };
+            // looking for way to split text with lowest badness
+            //console.log(text);
+            let [splitLines, badness] = testLines([], widths, width/height);
+            //console.log("best:")
+            //console.log(splitLines);
+            let splitText = [];
+            for (const line of splitLines){
+                const lineWords = boxes.slice(0, line.length);
+                //console.log(lineWords);
+                let lineText = "";
+                for (const word of lineWords){
+                    lineText += word;
+                    const spacer = spacers.shift();
+                    if (spacer == " "){
+                        lineText += " ";
+                    };
+                };
+                splitText.push(lineText.trim());
+                boxes = boxes.slice(line.length);
+            };
+            text = splitText.join("\n");
+
+        };
         // draw text
         fontSize(ctx, height);
         let textLines = String(text).split("\n");
@@ -142,11 +242,6 @@ button.addEventListener("click", function(){
             //ctx.fillText(line, x - lineSize.width/2, y + height/2 - size * index - (height-(size*textLines.length))/2);
             ctx.fillText(line, x - lineSize.width/2, y - size * (textLines.length/2 - index - 1/2));
         };
-        /*fontSize(ctx, height);
-        let textSize = ctx.measureText(text);
-        fontSize(ctx, Math.min(height, height * (width / textSize.width)));
-        textSize = ctx.measureText(text);
-        ctx.fillText(text, x - textSize.width/2, y + textSize.actualBoundingBoxAscent/2);*/
     };
 
     //format number
@@ -216,12 +311,12 @@ button.addEventListener("click", function(){
             page1.drawImage(images[0], 0, 0, 1080, 1920);
 
             page1.fillStyle = "black";
-            textBox(page1, 540, 300, 180, 80, year, showBounds);
+            textBox(page1, 540, 300, 180, 80, year, showBounds, false);
             page1.fillStyle = red;
-            textBox(page1, 540, 560, 800, 200, formatNumber(summary.get("works")), showBounds);
-            textBox(page1, 540, 950, 800, 150, formatNumber(summary.get("words")), showBounds);
+            textBox(page1, 540, 560, 800, 200, formatNumber(summary.get("works")), showBounds, false);
+            textBox(page1, 540, 950, 800, 150, formatNumber(summary.get("words")), showBounds, false);
             page1.fillStyle = "black";
-            textBox(page1, 540, 1080, 300, 100, "words", showBounds);
+            textBox(page1, 540, 1080, 300, 100, "words", showBounds, false);
             textBox(page1, 540, 1240, 600, 200, "that's a number of words.", showBounds);
             
             //longest work
@@ -229,7 +324,7 @@ button.addEventListener("click", function(){
             textBox(page1, 540, 1500, 800, 120, summary.get("words_title")[0][0], showBounds);
             page1.fillStyle = "black";
             textBox(page1, 540, 1610, 800, 80, "by " + summary.get("words_author")[0][0], showBounds);
-            textBox(page1, 540, 1680, 800, 50, "with " + formatNumber(summary.get("words_title")[0][1]) + " words", showBounds);
+            textBox(page1, 540, 1680, 800, 50, "with " + formatNumber(summary.get("words_title")[0][1]) + " words", showBounds, false);
             textBox(page1, 540, 1760, 500, 100, "that's also a number of words", showBounds);
 
             //page 2
@@ -242,7 +337,7 @@ button.addEventListener("click", function(){
             page2.fillStyle = red;
             textBox(page2, 540, 975, 700, 100, summary.get("fandoms")[1][0], showBounds);
             page2.fillStyle = "black";
-            textBox(page2, 540, 1050, 100, 50, "and", showBounds);
+            textBox(page2, 540, 1050, 100, 50, "and", showBounds, false);
             page2.fillStyle = red;
             textBox(page2, 540, 1125, 700, 100, summary.get("fandoms")[2][0], showBounds);
 
@@ -250,7 +345,7 @@ button.addEventListener("click", function(){
             page2.fillStyle = red;
             textBox(page2, 540, 1400, 700, 100, summary.get("characters")[0][0], showBounds);
             page2.fillStyle = "black";
-            textBox(page2, 540, 1520, 700, 50, "who appears in " + formatNumber(summary.get("characters")[0][1]) + " works", showBounds);
+            textBox(page2, 540, 1520, 700, 50, "who appears in " + formatNumber(summary.get("characters")[0][1]) + " works", showBounds, false);
 
             //page 3
             const page3 = createPage("page-3");
@@ -264,9 +359,9 @@ button.addEventListener("click", function(){
 
             //top 3 ships, number of fics
             page3.fillStyle = "white";
-            textBox(page3, 190, 550, 250, 50, formatNumber(summary.get("relationships")[0][1]) + " fics", showBounds);
-            textBox(page3, 520, 760, 250, 50, formatNumber(summary.get("relationships")[1][1]) + " fics", showBounds);
-            textBox(page3, 880, 930, 250, 50, formatNumber(summary.get("relationships")[2][1]) + " fics", showBounds);
+            textBox(page3, 190, 550, 250, 50, formatNumber(summary.get("relationships")[0][1]) + " fics", showBounds, false);
+            textBox(page3, 520, 760, 250, 50, formatNumber(summary.get("relationships")[1][1]) + " fics", showBounds, false);
+            textBox(page3, 880, 930, 250, 50, formatNumber(summary.get("relationships")[2][1]) + " fics", showBounds, false);
             
             // top 5 authors
             let topAuthors = summary.get("authors").slice(0,5);
@@ -275,7 +370,7 @@ button.addEventListener("click", function(){
                 topAuthorsNames.push(author[0]);
             };
             page3.fillStyle = "black";
-            textBox(page3, 540, 1560, 850, 350, topAuthorsNames.join("\n"), showBounds);
+            textBox(page3, 540, 1560, 850, 350, topAuthorsNames.join("\n"), showBounds, false);
 
             //page 4
             const page4 = createPage("page-4");
@@ -289,10 +384,10 @@ button.addEventListener("click", function(){
             textBox(page4, 600, 1420, 500, 100, summary.get("tags")[3][0], showBounds);
             //top 4 tags, number of fics
             page4.fillStyle = "black";
-            textBox(page4, 700, 510, 500, 50, summary.get("tags")[0][1] + " fics", showBounds);
-            textBox(page4, 800, 970, 500, 50, summary.get("tags")[1][1] + " fics", showBounds);
-            textBox(page4, 750, 1260, 500, 50, summary.get("tags")[2][1] + " fics", showBounds);
-            textBox(page4, 600, 1500, 500, 50, summary.get("tags")[3][1] + " fics", showBounds);
+            textBox(page4, 700, 510, 500, 50, summary.get("tags")[0][1] + " fics", showBounds, false);
+            textBox(page4, 800, 970, 500, 50, summary.get("tags")[1][1] + " fics", showBounds, false);
+            textBox(page4, 750, 1260, 500, 50, summary.get("tags")[2][1] + " fics", showBounds, false);
+            textBox(page4, 600, 1500, 500, 50, summary.get("tags")[3][1] + " fics", showBounds, false);
             
             //top rating
             page4.fillStyle = "white";

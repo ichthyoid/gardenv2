@@ -61,12 +61,12 @@ For example:
 will group multiple variations of the Life is Strange fandom tag and shorten Max's character and relationship tags. (multiple instances of the same tag alias will be counted once)
 
 
-## Running Locally
+## Running locally
 
 1. Install [nodejs and npm](https://nodejs.org/en/download).
 2. Clone files from the [github repository](https://github.com/ichthyoid/AO3_wrapped). If you do not have git installed you can also download the files by clicking Code -> Download ZIP
 3. Run `npx http-server -p 1313`
 
-## Additional Statistics with jupyter notebook
+## Additional statistics with jupyter notebook
 
 (coming soon)

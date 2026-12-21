@@ -23,8 +23,12 @@ The main advantages are: you can easily inspect every line of code that your bro
 Work data from previous pages is kept in [session storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage) encoded as base64 to ensure special characters are preserved.
 Session storage is reserved by your browser for a specific tab, so no data leaves your device and all data is lost when you close that tab.
 
+## Which browser should I use?
+
+The javascript code relies on functions implemented by the browser, however any modern browser should work. If you run into issues try a recent version of firefox.
+
 ## Does this site collect any data?
 
-This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages. There is no server to send data to (cloudflare collects some analytics which I don't care about).
+None of the data you enter leaves your device. This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages, so there is no server to send data to (however cloudflare collects some analytics).
 The only script that runs is the [image creator](/js/wrapped.js).
 You can also run everything [locally](/ao3/wrapped_usage/#running-locally).

@@ -8,8 +8,7 @@ tags:
  - tech
  - ao3
 ---
-# AO3 Wrapped
-**In active development**
+# AO3 Wrapped 2025
 
 See [usage notes](/ao3/wrapped_usage) and [faq](/ao3/wrapped_faq).
 

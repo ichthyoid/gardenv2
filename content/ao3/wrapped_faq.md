@@ -26,6 +26,7 @@ Session storage is reserved by your browser for a specific tab, so no data leave
 ## Which browser should I use?
 
 The javascript code relies on functions implemented by the browser, however any modern browser should work. If you run into issues try a recent version of firefox.
+The bookmarklet will probably not work on mobile.
 
 ## Does this site collect any data?
 

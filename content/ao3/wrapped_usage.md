@@ -32,6 +32,12 @@ Closing the tab or your browser will lose all data immediately! Save your data t
 This website does not save your data! Closing the tab or your browser will lose all the data you've input and all images! Right click -> Save Image As to download your images!
 {{< /md-blockquote >}}
 
+## Limitations
+The bookmarklet uses data from your ao3 history pages, which do not list if you actually read the works.
+You can set works as "Marked for Later" to exclude them from statistics without removing them from your history.
+
+Works are listed by the last date you visited them. For example if you read a work in 2025 and again in 2026, it will no longer show up in your statistics for 2025.
+
 # Advanced topics
 ## Data format
 The data copied to your clipboard is in tab-separated-value (.tsv) format. Columns are separated by tabs and rows are separated by newline characters. Fields with multiple values (e.g. tags) are separated by commas.
@@ -60,13 +66,20 @@ For example:
 
 will group multiple variations of the Life is Strange fandom tag and shorten Max's character and relationship tags. (multiple instances of the same tag alias will be counted once)
 
+## Alternate data sources
+Flamebyrd also has a [bookmarklet](https://random.fangirling.net/scripts/ao3_works_stats/) for exporting AO3 history.
+Any tool that exports to a spreadsheet compatible format will work.
+You will need to rename the columns to match the [data format](#data-format).
+Fields with multiple values must to be split by commas without spaces, e.g. "tag1,tag2" not "tag1, tag2".
+Delete any unnecessary columns, depending on the tool the `summary` column may include line breaks which will break data input.
+Finally export as a .tsv file.
 
 ## Running locally
 
 1. Install [nodejs and npm](https://nodejs.org/en/download).
 2. Clone files from the [github repository](https://github.com/ichthyoid/AO3_wrapped). If you do not have git installed you can also download the files by clicking Code -> Download ZIP
-3. Run `npx http-server -p 1313`
+3. Run `npx http-server`
 
 ## Additional statistics with jupyter notebook
 
-(coming soon)
+(coming soon?)

@@ -1,5 +1,5 @@
 javascript:(function($){
-    /* version 1 */
+    /* version 1.1 */
     /* https://developer.mozilla.org/en-US/docs/Web/API/Window/btoa */
     function decodeB64(base64) {
         const binString = atob(base64);
@@ -24,6 +24,7 @@ javascript:(function($){
     const itemSep = ',';
     const lineSep = '\n';
     const autoNext = true;
+    const skipSummary = true;
     const mflText = 'Marked for Later';
     const visitPrefix = 'Last visited: ';
     const colNames = [
@@ -41,7 +42,7 @@ javascript:(function($){
         'relationships',
         'characters',
         'freeform',
-        'summary',
+        'series_id',
         'series_num',
         'series_name',
         'language',
@@ -57,7 +58,8 @@ javascript:(function($){
         'visit_month',
         'visit_year',
         'updates',
-        'visits'
+        'visits',
+        'summary'
     ];
     const colString = colNames.join('\t') + '\n';
 
@@ -90,9 +92,12 @@ javascript:(function($){
             return val;
         };
     };
-    let works = $('.work[role="article"]');
+    let works = $('.work[role="article"]:Not(.deleted)');
     all_stats = '';
     works.each(function(i){
+        if($(this).find('.header').is('.mystery')){
+            return;
+        };
         let id = this.id.replace('work_', '');
         let head = $(this).find('.header > .heading:not(.fandoms) a');
         let title = $(head[0]).text();
@@ -121,10 +126,18 @@ javascript:(function($){
         let characters= textArray($(this).find('.tags > .characters'));
         let freeforms = textArray($(this).find('.tags > .freeforms'));
 
-        let summary = textArray($(this).find('.summary p'));
+        let summary = "";
+        if (!skipSummary){
+            summary = textArray($(this).find('.summary p'));
+        };
 
-        let series_num = $(this).find('.series strong').text().replaceAll(/[^\d]/g, '');
-        let series_name = $(this).find('.series a').text();
+        let links = [];
+        $(this).find('.series a').each(function(){
+            links.push($(this).attr('href').replaceAll(/[^\d]/g, ''));
+        });
+        let series_id = links.join(itemSep);
+        let series_num = textArray($(this).find('.series strong'));
+        let series_name = textArray($(this).find('.series a'));
 
         let lang = $(this).find('.stats > dd.language').text();
         let words = formatNum($(this).find('.stats > dd.words'));
@@ -147,8 +160,8 @@ javascript:(function($){
         let visit_year = last_visit[2];
         let version = visit_data[1];
         let visit_count = visit_data[2].replace('once', 1).replaceAll(/[^\d]/g, '');
-        let work_stats = [id, title, author, fandoms, posted_day, posted_month, posted_year, rating, warnings, category, wip, relationships, characters, freeforms, summary, series_num, series_name, lang, words, chapters_curr, chapters_total, comments, kudos, bookmarks, hits, mfl, visit_day, visit_month, visit_year, version, visit_count];
-        work_stats = work_stats.map((a) => a.replaceAll(columnSep, ' ').replaceAll(lineSep, ' '));
+        let work_stats = [id, title, author, fandoms, posted_day, posted_month, posted_year, rating, warnings, category, wip, relationships, characters, freeforms, series_id, series_num, series_name, lang, words, chapters_curr, chapters_total, comments, kudos, bookmarks, hits, mfl, visit_day, visit_month, visit_year, version, visit_count, summary];
+        work_stats = work_stats.map((a) => String(a).replaceAll(columnSep, ' ').replaceAll(lineSep, ' '));
         all_stats += work_stats.join(columnSep) + lineSep;
     });
     

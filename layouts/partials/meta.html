@@ -2,10 +2,9 @@
 <title>{{ .Page.Title }}</title>
  {{ $style := resources.Get "sass/main.scss" | css.Sass | resources.Minify }}
 <link rel="stylesheet" href="{{ $style.Permalink }}">
-{{ $cmuroman := resources.Get "fonts/cmu_roman/sil-open-font-license.txt" }}
-<link rel="font-liscense" href="{{ $cmuroman.Permalink }}">
-{{ $leaguespartan := resources.Get "fonts/league_spartan/sil-open-font-license.txt" }}
-<link rel="font-liscense" href="{{ $leaguespartan.Permalink }}">
+<link rel="font-liscense" href="/fonts/cmu_roman/ofl-cmunrm.txt">
+<link rel="font-liscense" href="/fonts/league_spartan/ofl-league-spartan.txt">
+<link rel="font-liscense" href="/fonts/junicode/ofl-junicode.txt">
 <link rel="icon" type="image/png" href="/icon.png">
 <link rel="shortcut icon" type="image/png" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">

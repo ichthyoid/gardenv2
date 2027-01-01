@@ -11,7 +11,7 @@ tags:
 
 ## Where did this idea come from?
 
-This project is a rewrite of [soupbanana's](https://github.com/soupbanana/AO3_wrapped) [AO3 wrapped](https://colab.research.google.com/drive/1kziFkOTSIKvor8QJCzcugXPWNGR9TL5J).
+This project started as a rewrite of [soupbanana's](https://github.com/soupbanana/AO3_wrapped) [AO3 wrapped](https://colab.research.google.com/drive/1kziFkOTSIKvor8QJCzcugXPWNGR9TL5J), available [here](/ao3/ao3_wrapped).
 
 ## What is a bookmarklet? Why use one?
 
@@ -30,6 +30,10 @@ The bookmarklet will probably not work on mobile.
 
 ## Does this site collect any data?
 
-None of the data you enter leaves your device. This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages, so there is no server to send data to (however cloudflare collects some analytics).
-The only script that runs is the [image creator](/js/wrapped.js).
+None of the data you enter leaves your device. This is a [static website](https://en.wikipedia.org/wiki/Static_web_page) hosted on cloudflare pages ([source code](https://github.com/ichthyoid/gardenv2)), so there is no server to send data to (however cloudflare collects some analytics).
+The only script that runs is the [image creator](/js/bookmark.js) ([old version](/js/wrapped.js)).
 You can also run everything [locally](/ao3/wrapped_usage/#running-locally).
+
+## Contact
+
+Got questions? Know someone who has any sense of graphic design? Contact me on [tumblr](https://www.tumblr.com/blog/minimum-underdrive).

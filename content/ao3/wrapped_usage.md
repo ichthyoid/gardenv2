@@ -13,7 +13,7 @@ tags:
 2. Go to https://archiveofourown.org/users/(your-username)/readings.
 3. Click the bookmark you've created to read the contents of that page of your history and take you to the next page.
 4. Continue clicking the bookmark until you've gone **past** the last page of history you want to record.
-5. Paste the contents of your clipboard into [ao3 wrapped](/ao3/ao3_wrapped) or a text file.
+5. Paste the contents of your clipboard into [ao3 wrapped](/ao3/bookmark) or a text file.
 
 You can click the bookmark on a page you've already read or read a new page to paste the data into your clipboard again.
 
@@ -22,7 +22,7 @@ Closing the tab or your browser will lose all data immediately! Save your data t
 {{< /md-blockquote >}}
 
 ## Image creator
-1. Go to [ao3 wrapped](/ao3/ao3_wrapped).
+1. Go to [ao3 wrapped](/ao3/bookmark).
 2. Type in a year to filter by year (optional).
 3. Paste in your data from the bookmarklet.
 4. Paste in your aliases (optional).
@@ -77,9 +77,9 @@ Finally export as a .tsv file.
 ## Running locally
 
 1. Install [nodejs and npm](https://nodejs.org/en/download).
-2. Clone files from the [github repository](https://github.com/ichthyoid/AO3_wrapped). If you do not have git installed you can also download the files by clicking Code -> Download ZIP
+2. Clone files from the [github repository](https://github.com/ichthyoid/bookmark) ([old version](https://github.com/ichthyoid/AO3_wrapped)). If you do not have git installed you can also download the files by clicking Code -> Download ZIP
 3. Run `npx http-server`
 
 ## Additional statistics with jupyter notebook
 
-(coming soon?)
+(coming "soon")

@@ -57,7 +57,7 @@ The columns required to create the graphics are:
 
 ## Aliases
 Aliases allow you to change the displayed names of tags, or to group multiple tags under the same name (similar to tag synonyms).
-Alias data is formatted as a .tsv like the main data input. Tirst column is the name of the data column to apply changes to, the second column is the new value name, and any subsequent columns are the values to change
+Alias data is formatted as a .tsv like the main data input. The first column is the name of the data column to apply changes to, the second column is the new value name, and any subsequent columns are the values to change
 
 For example:
 

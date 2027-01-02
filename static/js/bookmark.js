@@ -36,6 +36,41 @@ function rankCol(data, colNames, colName){
     return dataSorted;
 };
 
+// rank the sum of one column, sorted by tags in another column
+// e.g. sum of words (value column) by author (sort column)
+function rankVals(data, colNames, valColName, sortColName){
+    let colNum = colNames.indexOf(valColName);
+    let sortColNum = colNames.indexOf(sortColName);
+    let dataMap = new Map();
+    data.forEach(function(work){
+        let workData = work[sortColNum].split(",");
+        for (const e of workData){
+            if (e != "" && dataMap.has(e)){
+                dataMap.set(e, dataMap.get(e) + Number(work[colNum]));
+            } else {
+                dataMap.set(e, Number(work[colNum]));
+            };
+        };
+    });
+    let dataSorted = [...dataMap.entries()].sort((a,b) => b[1] - a[1]);
+    return dataSorted;
+};
+
+// get data from a column with a specific work id
+function getCol(data, colNames, workId, idColName="id"){
+    const workMap = new Map();
+    const idColNum = colNames.indexOf(idColName);
+    for (const work of data){
+        if (work[idColNum] == workId){
+            for (let i=0; i<work.length; i++){
+                workMap.set(colNames[i], work[i]);
+            };
+            break;
+        };
+    };
+    return workMap;
+};
+
 function rankWorks(data, colNames, rankCol, labelCol){
     const rankColNum = colNames.indexOf(rankCol);
     const labelColNum = colNames.indexOf(labelCol);
@@ -55,7 +90,7 @@ function formatList(list){
     for (const item of list){
         out.push(item[0] + " (" + item[1] + ")");
     };
-    return out.join(", ");
+    return out.join("\n");
 };
 
 //format number
@@ -571,22 +606,32 @@ button.addEventListener("click", function(){
     summary.set("authors", rankCol(data, colNames, "author"));
     summary.set("ratings", rankCol(data, colNames, "rating"));
     summary.set("categories", rankCol(data, colNames, "categories"));
-    summary.set("words_title", rankWorks(data, colNames, "words", "title"));
-    summary.set("words_author", rankWorks(data, colNames, "words", "author"));
     summary.set("works_month", rankCol(data, colNames, "visit_month"));
+    summary.set("words_id", rankWorks(data, colNames, "words", "id"));
+    summary.set("words_author", rankVals(data, colNames, "words", "author"));
 
     const extraStats = document.getElementById("extra-stats");
     if (extraStats.checked){
         const statsText = [];
         statsText.push("# Words: " + summary.get("words"));
         statsText.push("# Works: " + summary.get("works"));
-        statsText.push(createSummary(summary, "fandoms", 10, "Fandoms by number of works"));
-        statsText.push(createSummary(summary, "characters", 10, "Tags by number of works"));
-        statsText.push(createSummary(summary, "tags", 10, "Tags by number of works"));
+        statsText.push(createSummary(summary, "fandoms", 15, "Fandoms by number of works"));
+        statsText.push(createSummary(summary, "characters", 20, "Characters by number of works"));
+        statsText.push(createSummary(summary, "relationships", 40, "Relationships by number of works"));
+        statsText.push(createSummary(summary, "tags", 100, "Tags by number of works"));
         statsText.push(createSummary(summary, "categories", 7, "Categories by number of works"));
         statsText.push(createSummary(summary, "ratings", 5, "Ratings by number of works"));
         statsText.push(createSummary(summary, "authors", 10, "Authors by number of works"));
         statsText.push(createSummary(summary, "words_author", 10, "Authors by number of words"));
+        const wordsById = summary.get("words_id");
+        let wordsByWork = [];
+        for (const id of wordsById){
+            const workData = getCol(data, colNames, id[0]);
+            console.log(workData);
+            wordsByWork.push([workData.get("title") + " by " + workData.get("author").split(",").join(", "), workData.get("words")])
+        };
+        summary.set("words_work", wordsByWork);
+        statsText.push(createSummary(summary, "words_work", 10, "Works by number of words"));
         document.getElementById("output-text").innerText = statsText.join("\n\n");
     } else {
         document.getElementById("output-text").innerText = "";
